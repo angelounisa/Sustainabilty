@@ -80,6 +80,7 @@ indicator:
     "E": [E_mm]
     "P6h": [P6h_mm]
     "E + A7d": [E_mm, A7d_mm]
+    "E + D": [E_mm, D_h]
     "D + P6h": [D_h, P6h_mm]
     "E + NV VWC0 15": [E_mm, NV_VWC0_15]
     "P6h + NV VWC0 15": [P6h_mm, NV_VWC0_15]

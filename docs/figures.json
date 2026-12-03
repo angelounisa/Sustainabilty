@@ -123,5 +123,10 @@
 "file": "Fig17_indicator_timeline_best.png",
 "tab": "s-ind",
 "caption": "Valore dell'indicatore migliore evento per evento"
+},
+{
+"file": "Fig21_indicator_VWC60.png",
+"tab": null,
+"caption": "Fig21_indicator_VWC60"
 }
 ]
