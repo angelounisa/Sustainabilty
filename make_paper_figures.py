@@ -277,12 +277,12 @@ def fig7():
     rng = np.random.default_rng(1)
     for a, (c, lab) in zip(axs.ravel(), feats):
         x0, x1 = D[c][D.Y == 0].dropna(), D[c][D.Y == 1].dropna()
-        bp = a.boxplot([x0, x1], patch_artist=True, widths=.5, showfliers=False, medianprops=dict(color="k"))
-        for b_, col in zip(bp["boxes"], [C["nols"], C["ls"]]):
-            b_.set(facecolor=col, alpha=.4)
+        bp = a.boxplot([x0], positions=[1], patch_artist=True, widths=.5, showfliers=False,
+                       medianprops=dict(color="k"))
+        bp["boxes"][0].set(facecolor=C["nols"], alpha=.4)   # landslide events: individual stars only (n = 3-4)
         a.scatter(1 + rng.uniform(-.1, .1, len(x0)), x0, s=7, color=C["nols"], edgecolor="k", lw=.2, zorder=3)
         a.scatter(np.full(len(x1), 2), x1, s=70, marker="*", color=C["ls"], edgecolor="k", lw=.4, zorder=4)
-        a.set_xticks([1, 2], ["no landslide", "landslide"], fontsize=7.5)
+        a.set_xticks([1, 2], ["no landslide", "landslide"], fontsize=7.5); a.set_xlim(.5, 2.5)
         if "s0" in c:
             a.set_yscale("log")
         p = T.loc[c, "p"]
@@ -329,100 +329,41 @@ def fig8():
 
 # ------------------------------------------------------------------ Fig 9
 def fig9():
-    xcol = "NV_VWC0_15"
-    fig, axs = plt.subplots(2, 3, figsize=(W, 4.9), sharex=True, sharey=True)
-    for a, g in zip(axs.ravel(), GAUGES):
-        D = EV[EV.gauge == g].dropna(subset=[xcol])
-        n, l = D[D.Y == 0], D[D.Y == 1]
-        kde = stats.gaussian_kde(np.vstack([n[xcol], n.E_mm]), bw_method=CFG["stats"]["kde_bw"])
-        xx, yy = np.meshgrid(np.linspace(.02, .14, 150), np.linspace(0, 260, 150))
-        zz = kde(np.vstack([xx.ravel(), yy.ravel()])).reshape(xx.shape)
-        a.contourf(xx, yy, zz, levels=np.linspace(zz.max() * .08, zz.max(), 7), cmap="Blues", alpha=.75)
-        a.scatter(n[xcol], n.E_mm, s=9, color="#444", label="no landslide")
-        a.scatter(l[xcol], l.E_mm, marker="*", s=120, color=C["ls"], edgecolor="k", lw=.4, label="landslide")
-        for r in l.itertuples():
-            a.annotate(r.landslide.replace(",", "+"), (getattr(r, xcol), r.E_mm), xytext=(4, 3),
-                       textcoords="offset points", fontsize=7)
-        auc = DT.query("gauge == @g and feature == 'E_mm'").AUC_star.iloc[0]
-        a.set_title(g, loc="left")
-    fig.supxlabel("antecedent VWC$_0$, non-vegetated site, 15 cm (m$^3$ m$^{-3}$)", fontsize=9, y=.02)
-    for a in axs[:, 0]:
-        a.set_ylabel("cumulative rainfall E (mm)")
-    leg = axs[1, 2]; leg.axis("off")
-    leg.legend(handles=[Line2D([], [], marker="o", ls="", color="#444", ms=4, label="non-triggering event"),
-                        Line2D([], [], marker="*", ls="", mfc=C["ls"], mec="k", ms=11, label="landslide event"),
-                        Patch(color="#6baed6", label="KDE of non-triggering\nevents (density)")],
-               loc="center", fontsize=8)
-    axs[1, 2].tick_params(labelbottom=False)
-    fig.tight_layout()
-    save(fig, "Fig09_E_vs_VWC0_NV15")
+    rows = [("NV", 15), ("NV", 30), ("NV", 60), ("V", 15), ("V", 35), ("V", 60)]
+    fig, axs = plt.subplots(len(rows), len(GAUGES), figsize=(W, 9.6), sharey=True)
+    for i, (site, z) in enumerate(rows):
+        xcol = f"{site}_VWC0_{z}"
+        allx = EV[xcol].dropna()
+        lo, hi = allx.min(), allx.max(); pad = .08 * (hi - lo); lo, hi = lo - pad, hi + pad
+        for j, g in enumerate(GAUGES):
+            a = axs[i, j]
+            D = EV[EV.gauge == g].dropna(subset=[xcol])
+            n, l = D[D.Y == 0], D[D.Y == 1]
+            kde = stats.gaussian_kde(np.vstack([n[xcol], n.E_mm]), bw_method=CFG["stats"]["kde_bw"])
+            xx, yy = np.meshgrid(np.linspace(lo, hi, 150), np.linspace(0, 260, 150))
+            zz = kde(np.vstack([xx.ravel(), yy.ravel()])).reshape(xx.shape)
+            a.contourf(xx, yy, zz, levels=np.linspace(zz.max() * .08, zz.max(), 7), cmap="Blues", alpha=.75)
+            a.scatter(n[xcol], n.E_mm, s=4, color="#444", lw=0)
+            a.scatter(l[xcol], l.E_mm, marker="*", s=55, color=C["ls"], edgecolor="k", lw=.3, zorder=4)
+            for r in l.itertuples():
+                a.annotate(r.landslide.replace(",", "+"), (getattr(r, xcol), r.E_mm), xytext=(2, 2),
+                           textcoords="offset points", fontsize=5.5)
+            a.set_xlim(lo, hi); a.set_ylim(0, 260)
+            a.tick_params(labelsize=6.5)
+            a.locator_params(axis="x", nbins=3)
+            if i == 0:
+                a.set_title(g, fontsize=8)
+            if j == 0:
+                a.set_ylabel(f"{site} {z} cm\nE (mm)", fontsize=7.5)
+            a.set_xlabel("VWC$_0$ (m$^3$ m$^{-3}$)" if i == len(rows) - 1 else "", fontsize=7)
+    fig.tight_layout(rect=(0, .04, 1, 1), h_pad=.6, w_pad=.3)
+    fig.legend(handles=[Line2D([], [], marker="o", ls="", color="#444", ms=3, label="non-triggering event"),
+                        Line2D([], [], marker="*", ls="", mfc=C["ls"], mec="k", ms=9, label="landslide event"),
+                        Patch(color="#6baed6", label="KDE of non-triggering events")],
+               loc="lower center", ncol=3, bbox_to_anchor=(.5, 0), fontsize=8)
+    save(fig, "Fig09_E_vs_VWC0_all_depths")
 
 
-# ------------------------------------------------------------------ Fig 10
-def fig10():
-    D = EV[EV.gauge == REF]
-    fig, axs = plt.subplots(1, 2, figsize=(W, 3.5), sharey=True)
-    mk = {"L1": "o", "L2": "s", "L3,L4": "D", "L3": "D", "L4": "^"}
-    for a, site in zip(axs, ["NV", "V"]):
-        dd = SITES[site]["depths_cm"]
-        n = D[D.Y == 0]
-        med = [n[f"{site}_VWC0_{d}"].median() for d in dd]
-        q1 = [n[f"{site}_VWC0_{d}"].quantile(.25) for d in dd]; q3 = [n[f"{site}_VWC0_{d}"].quantile(.75) for d in dd]
-        a.fill_betweenx(dd, q1, q3, color="#4a7fb5", alpha=.18, label="IQR, non-triggering events")
-        a.plot(med, dd, "--", color="#4a7fb5", marker="o", ms=4, label="median, non-triggering events")
-        for r in D[D.Y == 1].itertuples():
-            a.plot([getattr(r, f"{site}_VWC0_{d}") for d in dd], dd, "-", color=C["ls"], marker=mk[r.landslide],
-                   ms=5, mfc="w", label=f"landslide {r.landslide.replace(',', '+')}")
-        a.set_title(f"({'a' if site == 'NV' else 'b'}) {'Non-vegetated' if site == 'NV' else 'Vegetated'} site",
-                    loc="left", fontweight="bold", fontsize=9)
-        a.set_xlabel("antecedent VWC$_0$ (m$^3$ m$^{-3}$)")
-        a.set_yticks(dd)
-    axs[0].set_yticks([15, 30, 35, 60]); axs[0].set_yticklabels(["15", "30", "35", "60"])
-    axs[0].invert_yaxis(); axs[0].set_ylabel("depth (cm)")
-    h, l = axs[0].get_legend_handles_labels()
-    fig.tight_layout(rect=(0, .13, 1, 1))
-    fig.legend(h, l, loc="lower center", ncol=3, bbox_to_anchor=(.5, 0), fontsize=7.5)
-    save(fig, "Fig10_VWC0_profiles")
-
-
-# ------------------------------------------------------------------ Fig 11
-def fig11():
-    pooled = pd.DataFrame(IND["pooled"]).set_index("strategy")
-    bg = pd.DataFrame(IND["by_gauge"])
-    sel = [("E", "E"), ("E + A7d", "E + $A_{7d}$"), ("E + NV VWC0 15", "E + VWC$_0$ NV 15"),
-           ("E + NV s0 15", "E + $s_0$ NV 15"), ("D + P6h + NV VWC0 30", "D + $P_{6h}$ + VWC$_0$ NV 30"),
-           ("E + P6h + A7d + NV VWC0 15", "E + $P_{6h}$ + $A_{7d}$ + VWC$_0$ NV 15"),
-           ("All rain (8 var)", "all 8 rainfall variables"),
-           ("All rain + all VWC0 + NV s0 (15 var)", "all 15 variables"),
-           ("D + A7d + V dVWC 60 (event)", "D + $A_{7d}$ + ΔVWC V 60 (during event)"),
-           ("SEL rain + VWC0 (2 var)", "selected in each fold: rain + VWC$_0$")]
-    tri = pd.DataFrame(IND["triples"])
-    best3 = tri.iloc[0]
-    fig, axs = plt.subplots(1, 2, figsize=(W, 4.4), sharey=True, gridspec_kw=dict(width_ratios=[1.25, 1]))
-    y = np.arange(len(sel))[::-1]
-    a = axs[0]
-    for off, met, col in [(.22, "POD", "#2e7d32"), (0, "POFD", "#e8834c"), (-.22, "TSS", "#3f51b5")]:
-        v = [pooled.loc[s, met] for s, _ in sel]
-        a.barh(y + off, v, height=.21, color=col, label={"POD": "POD (landslides detected)",
-                                                         "POFD": "POFD (false alarms / non-triggering)",
-                                                         "TSS": "TSS = POD − POFD"}[met])
-    a.set_yticks(y, [l for _, l in sel], fontsize=7.5)
-    a.set_xlim(0, 1); a.set_xlabel("score (5 gauges pooled)")
-    b = axs[1]
-    for k, g in enumerate(GAUGES):
-        v = [bg[(bg.strategy == s) & (bg.gauge == g)].TSS.iloc[0] for s, _ in sel]
-        b.scatter(v, y + (k - 2) * .1, s=14, color=GC[g], label=g, zorder=3)
-    b.scatter([pooled.loc[s, "TSS"] for s, _ in sel], y, marker="|", s=160, color="k", label="pooled", zorder=4)
-    b.set_xlim(-.2, 1.02); b.set_xlabel("TSS per rain gauge")
-    panel(a, "a", x=-.62); panel(b, "b", x=-.05)
-    fig.tight_layout(rect=(0, .14, 1, 1))
-    ha, la = a.get_legend_handles_labels(); hb, lb = b.get_legend_handles_labels()
-    fig.legend(ha, la, loc="lower left", bbox_to_anchor=(.0, 0), ncol=1, fontsize=7)
-    fig.legend(hb, lb, loc="lower right", bbox_to_anchor=(1, 0), ncol=3, fontsize=7)
-    save(fig, "Fig11_indicator_performance")
-
-
-# ------------------------------------------------------------------ Fig 12 (16 predefined families)
 def fig12():
     R = pd.read_csv(P["tables"] / "T27_indicator_families.csv")
     ref = pd.read_csv(P["tables"] / "T20_indicator_performance_pooled.csv").set_index("strategy").TSS
@@ -435,8 +376,9 @@ def fig12():
     def tex(l):
         return (l.replace("I + ", "$I_{max}$ + ").replace("VWC0", "VWC$_0$").replace(" + A", " + $A$"))
     fig = plt.figure(figsize=(W, 10.4))
-    gs = fig.add_gridspec(3, 3, height_ratios=[2.1, 1, 1], hspace=.68, wspace=.18)
-    a = fig.add_subplot(gs[0, :])
+    G = fig.add_gridspec(2, 1, height_ratios=[2.1, 2.0], hspace=.5)
+    gs = G[1].subgridspec(2, 3, hspace=.42, wspace=.18)
+    a = fig.add_subplot(G[0])
     rng = np.random.default_rng(2)
     fams = list(range(1, 17))
     for f in fams:
@@ -450,8 +392,6 @@ def fig12():
         a.text(1.005, y0, f"{b.TSS:.2f} ({int(b.TP)}/18, {int(b.FP)} FA)", va="center", fontsize=7, transform=a.get_yaxis_transform())
     a.set_yticks([17 - f for f in fams], [f"({f}) {tex(flab[f])}" for f in fams], fontsize=7.5)
     a.set_ylim(.4, 16.6); a.set_xlim(.35, 0.85)
-    for nm, col, ls, lb in [("E", "#c62828", "--", "E alone"), ("E + NV VWC0 15", "#2e6b4f", "-.", "E + VWC$_0$ NV 15")]:
-        a.axvline(ref[nm], color=col, ls=ls, lw=1, label=f"{lb}: {ref[nm]:.2f}")
     a.set_xlabel("pooled TSS (leave-one-event-out, 5 gauges)")
     a.text(1.005, 16.85, "best: TSS (LS detected, false alarms)", fontsize=7, transform=a.get_yaxis_transform(), va="bottom")
     h = [Line2D([], [], marker="o", ls="", color=SC[s_], mec="k", mew=.3, label=f"sensor {SL[s_]} cm") for s_ in SENS]
@@ -459,28 +399,96 @@ def fig12():
     h += [Line2D([], [], marker=MK[k_], ls="", color="w", mec="k", label=lb) for k_, lb in
           [("", "no antecedent rain")] + [(k_, AL[k_]) for k_ in ANT]]
     h += [Line2D([], [], marker="o", ls="", mfc="none", mec="k", ms=9, label="best of family")]
-    h += a.get_legend_handles_labels()[0][-2:]
-    a.legend(handles=h, loc="upper center", bbox_to_anchor=(.45, -.16), ncol=5, fontsize=7)
+    a.legend(handles=h, loc="upper center", bbox_to_anchor=(.45, -.16), ncol=4, fontsize=7)
     panel(a, "a", x=-.33, y=1.0)
     from matplotlib.colors import LinearSegmentedColormap
     cmap = LinearSegmentedColormap.from_list("ryg", ["#c62828", "#fdd835", "#1b7f3b"])
-    for i, f in enumerate([10, 11, 12, 13, 14, 16]):
-        ax = fig.add_subplot(gs[1 + i // 3, i % 3])
-        d = R[R.family == f].set_index(["sensor", "window"]).TSS
-        M = np.array([[d.loc[(s_, a_)] for a_ in ANT] for s_ in SENS])
+    # (b) every family in one of six matrices: rows = soil sensor (or none), columns = antecedent window (or none)
+    #     cell (none, none) = rain + D only; (none, A) = + A; (sensor, none) = + soil; (sensor, A) = + soil + A
+    BLOCKS = [("E + D + VWC$_0$", 1, 2, 5, 10), ("E + D + ΔVWC", 1, 2, 6, 11), ("E + D + ΔVWC + VWC$_0$", 1, 2, 7, 12),
+              ("$I_{max}$ + D + VWC$_0$", 3, 4, 9, 14), ("$I_{max}$ + D + ΔVWC", 3, 4, 8, 13),
+              ("$I_{max}$ + D + ΔVWC + VWC$_0$", 3, 4, 15, 16)]
+    COLS = [""] + ANT; ROWS = [""] + SENS
+    def val(f, sen, win):
+        d = R[R.family == f]
+        d = d[(d.sensor.fillna("") == sen) & (d.window.fillna("") == win)]
+        assert len(d) == 1, (f, sen, win)
+        return d.TSS.iloc[0], f
+    for i, (title, fr, fa, fs, fsa) in enumerate(BLOCKS):
+        ax = fig.add_subplot(gs[i // 3, i % 3])
+        M = np.full((len(ROWS), len(COLS)), np.nan); F = np.zeros_like(M, dtype=int)
+        for r_, sen in enumerate(ROWS):
+            for c_, win in enumerate(COLS):
+                f = fr if (sen == "" and win == "") else fa if sen == "" else fs if win == "" else fsa
+                M[r_, c_], F[r_, c_] = val(f, sen, win)
         im = ax.imshow(M, cmap=cmap, vmin=.4, vmax=.8, aspect="auto")
-        for r_ in range(len(SENS)):
-            for c_ in range(len(ANT)):
-                ax.text(c_, r_, f"{M[r_, c_]:.2f}", ha="center", va="center", fontsize=7)
-        ax.set_xticks(range(4), [AL[k_] for k_ in ANT], fontsize=7)
-        ax.set_yticks(range(5), [SL[s_] for s_ in SENS] if i % 3 == 0 else [], fontsize=7)
+        for r_ in range(len(ROWS)):
+            for c_ in range(len(COLS)):
+                ax.text(c_, r_, f"{M[r_, c_]:.2f}", ha="center", va="center", fontsize=6.5)
+        ax.axhline(.5, color="k", lw=.8); ax.axvline(.5, color="k", lw=.8)
+        ax.set_xticks(range(len(COLS)), ["none"] + [AL[k_] for k_ in ANT], fontsize=6.5)
+        ax.set_yticks(range(len(ROWS)), (["none"] + [SL[s_] for s_ in SENS]) if i % 3 == 0 else [], fontsize=6.5)
         ax.grid(False)
-        ax.set_title(f"({f}) {tex(flab[f])}", fontsize=7.5)
-    cax = fig.add_axes([.93, .08, .012, .38]); cb = fig.colorbar(im, cax=cax); cb.set_label("pooled TSS")
-    fig.text(.01, .43, "(b)", fontweight="bold", fontsize=10)
-    save(fig, "Fig12_indicator_families")
+        ax.set_title(f"{title}\nfamilies ({fr}), ({fa}), ({fs}), ({fsa})", fontsize=7)
+        if i % 3 == 0:
+            ax.set_ylabel("soil sensor", fontsize=7)
+        if i >= 3:
+            ax.set_xlabel("antecedent rainfall", fontsize=7)
+        if i == 0:
+            panel(ax, "b", x=-.42, y=1.2)
+    cax = fig.add_axes([.93, .11, .012, .3]); cb = fig.colorbar(im, cax=cax); cb.set_label("pooled TSS")
+    save(fig, "Fig13_indicator_families")
+
+
+def fig12_scheme():
+    """Logical scheme of the construction of the 16 predefined families."""
+    from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+    fig = plt.figure(figsize=(W, 5.6)); ax = fig.add_axes([0, 0, 1, 1]); ax.axis("off")
+    ax.set_xlim(0, 100); ax.set_ylim(0, 86)
+    def box(x, y, w, h, txt, fc, fs=7.5, ec="#555", bold=False):
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.4,rounding_size=1.2", fc=fc, ec=ec, lw=.8))
+        ax.text(x + w / 2, y + h / 2, txt, ha="center", va="center", fontsize=fs, fontweight="bold" if bold else None)
+    def arrow(x0, y0, x1, y1):
+        ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>", mutation_scale=9, lw=.8, color="#444"))
+    # variable pools
+    box(1, 72, 22, 11, "Event rainfall\nE  or  $I_{max}$", "#fde0dc")
+    box(26, 72, 16, 11, "Duration\nD", "#fde0dc")
+    box(45, 72, 23, 11, "Antecedent rainfall A\n$A_{3d}$, $A_{7d}$, $A_{14d}$, $A_{30d}$\n(one window at a time)", "#e3f2fd", fs=7)
+    box(71, 72, 28, 11, "Soil water, one sensor at a time\nNV 15, NV 30, NV 60, V 35, V 60 cm\nVWC$_0$, ΔVWC or both (same sensor)", "#e8f5e9", fs=7)
+    ax.text(50, 67.3, "rainfall term (columns)  ×  soil-water term (rows)  →  16 families, 160 combinations",
+            ha="center", va="center", fontsize=8, style="italic")
+    # matrix
+    cols = ["E + D", "E + D + A", "$I_{max}$ + D", "$I_{max}$ + D + A"]
+    rows = ["no soil variable", "+ VWC$_0$", "+ ΔVWC", "+ ΔVWC + VWC$_0$"]
+    fam = [[1, 2, 3, 4], [5, 10, 9, 14], [6, 11, 8, 13], [7, 12, 15, 16]]
+    nn = [[1, 4, 1, 4], [5, 20, 5, 20], [5, 20, 5, 20], [5, 20, 5, 20]]
+    x0, cw, y0, rh = 22, 19, 58, 10.5
+    for c_, cl in enumerate(cols):
+        box(x0 + c_ * cw + .6, y0 + .6, cw - 1.2, 4.4, cl, "#fde0dc" if "A" not in cl.replace("$", "").split("+")[-1] else "#e3f2fd", fs=7.5, bold=True)
+    for r_, rl in enumerate(rows):
+        y = y0 - (r_ + 1) * rh
+        box(1, y + .8, 18.5, rh - 1.6, rl, "#e8f5e9" if r_ else "#f2f2f2", fs=7.5, bold=True)
+        for c_ in range(4):
+            f, n = fam[r_][c_], nn[r_][c_]
+            fc = ["#ffffff", "#f6fbf6", "#f6fbf6", "#f6fbf6"][r_]
+            box(x0 + c_ * cw + .6, y + .8, cw - 1.2, rh - 1.6, f"({f})\nn = {n}", fc, fs=7.5)
+    ax.text(x0 + 2 * cw, y0 - 4 * rh - 3.2,
+            "n = number of combinations: 1 (rainfall only), 4 (× windows), 5 (× sensors), 20 (× sensors × windows)",
+            ha="center", fontsize=7)
+    # evaluation chain
+    yb = 3
+    steps = ["each combination C", "indicator $I_C$\n(Eqs. 7–9)", "threshold τ*\n(Eqs. 10–11)",
+             "leave-one-event-out\n(Eq. 12)", "pooled TSS, 5 gauges\n(Eq. 13; Table 10, Fig. 13)"]
+    bw = 17.2
+    for k, t in enumerate(steps):
+        box(1 + k * (bw + 3), yb, bw, 7.5, t, "#fff8e1", fs=7)
+        if k:
+            arrow(1 + k * (bw + 3) - 2.9, yb + 3.75, 1 + k * (bw + 3) - .4, yb + 3.75)
+    save(fig, "Fig12_family_scheme")
+
+
 
 
 if __name__ == "__main__":
     shutil.copy("/home/claude/docs/img/Chapter_2.docx/word/media/image1.png", OUT / "Fig01_study_area.png")
-    fig2(); fig3(); fig4(); fig5(); fig6(); fig7(); fig8(); fig9(); fig10(); fig11(); fig12()
+    fig2(); fig3(); fig4(); fig5(); fig6(); fig7(); fig8(); fig9(); fig10(); fig11(); fig12_scheme(); fig12()

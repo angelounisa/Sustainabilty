@@ -133,6 +133,7 @@ CAPTIONS = {
     "Fig17_indicator_timeline_best": ("s-ind", "Valore dell'indicatore migliore evento per evento"),
     "Fig21_indicator_VWC60": ("s-ind", "Indicatori con il VWC a 60 cm (VWC0 e ΔVWC, V e NV): coppie con la pioggia e terne"),
     "Fig22_indicator_VWC_dVWC_combinations": ("s-ind", "Tutte le 1013 combinazioni (k = 2–10) di VWC0 e ΔVWC nei siti V e NV"),
+    "Fig25_family_scheme": ("s-ind", "Schema logico di costruzione delle 16 famiglie (termine di pioggia × termine di contenuto d'acqua)"),
     "Fig24_indicator_families": ("s-ind", "16 famiglie predefinite (E/Imax + D, pioggia antecedente, VWC0/ΔVWC per sensore): tutte le 160 combinazioni e mappe sensore × finestra"),
     "Fig23_indicator_all_families": ("s-ind", "Combinazioni di tutte le famiglie (pioggia, VWC0, ΔVWC, suzione): 27 874 con k = 2–5 e selezione progressiva fino a 21 variabili"),
 }

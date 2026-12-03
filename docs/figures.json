@@ -135,6 +135,11 @@
 "caption": "Tutte le 1013 combinazioni (k = 2–10) di VWC0 e ΔVWC nei siti V e NV"
 },
 {
+"file": "Fig25_family_scheme.png",
+"tab": "s-ind",
+"caption": "Schema logico di costruzione delle 16 famiglie (termine di pioggia × termine di contenuto d'acqua)"
+},
+{
 "file": "Fig24_indicator_families.png",
 "tab": "s-ind",
 "caption": "16 famiglie predefinite (E/Imax + D, pioggia antecedente, VWC0/ΔVWC per sensore): tutte le 160 combinazioni e mappe sensore × finestra"
