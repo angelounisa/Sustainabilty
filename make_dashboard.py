@@ -75,6 +75,21 @@ out = dict(
                 ext_h=CFG["hydro"]["response_extension_h"]),
 )
 json.dump(out, open(D / "data.json", "w"), separators=(",", ":"), allow_nan=False)
+# combination explorer (indicator, leave-one-event-out): three datasets
+def _comb(pooled, by_gauge, label):
+    p = pd.read_csv(P["tables"] / pooled); g = pd.read_csv(P["tables"] / by_gauge)
+    if "k" not in p:
+        p["k"] = p.combo.str.count(r" \+ ") + 1
+    p["group"] = p[[c for c in ("type", "group") if c in p][0]] if any(c in p for c in ("type", "group")) else ""
+    return dict(label=label, pooled=records(p[["combo", "k", "group", "TP", "FN", "FP", "TN", "POD", "POFD", "FAR", "TSS", "TSS_min"]]),
+                by_gauge=records(g[["gauge", "combo", "TP", "FN", "FP", "TN", "TSS"]]))
+combos = {"vwc": _comb("T25_indicator_VWC_dVWC_combinations.csv", "T25b_indicator_VWC_dVWC_by_gauge.csv",
+                       "Solo VWC0 e ΔVWC, V e NV (k = 2–10, 1013 combinazioni)"),
+          "vwc60": _comb("T24_indicator_VWC60_combinations.csv", "T24b_indicator_VWC60_by_gauge.csv",
+                         "Con VWC a 60 cm (VWC0/ΔVWC, V e NV) e pioggia (170 combinazioni)"),
+          "tri": _comb("T23_indicator_all_3var_pooled.csv", "T22_indicator_all_3var_by_gauge.csv",
+                       "Tutte le terne pioggia / VWC0 / suzione (455)")}
+json.dump(combos, open(D / "combos.json", "w"), separators=(",", ":"), allow_nan=False)
 print("data.json", round((D / "data.json").stat().st_size / 1e6, 2), "MB")
 
 CAPTIONS = {
@@ -103,6 +118,8 @@ CAPTIONS = {
     "Fig19_indicator_TSS_vs_nvars": ("s-ind", "TSS in funzione del numero di variabili"),
     "Fig20_indicator_all_3var": ("s-ind", "Tutti gli indicatori a 3 variabili"),
     "Fig17_indicator_timeline_best": ("s-ind", "Valore dell'indicatore migliore evento per evento"),
+    "Fig21_indicator_VWC60": ("s-ind", "Indicatori con il VWC a 60 cm (VWC0 e ΔVWC, V e NV): coppie con la pioggia e terne"),
+    "Fig22_indicator_VWC_dVWC_combinations": ("s-ind", "Tutte le 1013 combinazioni (k = 2–10) di VWC0 e ΔVWC nei siti V e NV"),
 }
 present = {f.stem for f in P["figures"].glob("*.png")}
 missing = set(CAPTIONS) - present

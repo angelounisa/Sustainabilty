@@ -137,6 +137,14 @@ p{margin:6px 0}
     <div id="ind-note" class="note"></div>
   </div>
   <div class="card" style="margin-top:12px">
+    <h3>Esplora le combinazioni di variabili</h3>
+    <p class="note">Stesso indicatore e stessa validazione leave-one-event-out; 5 pluviometri sommati (18 eventi con frana, 186 senza). Le combinazioni migliori sono scelte sugli stessi dati: risultati ottimistici. Clicca una riga per vedere il TSS per pluviometro.</p>
+    <div class="ctl">Insieme <select id="cx-set"><option value="vwc">VWC0 e ΔVWC (V e NV), k = 2–10</option><option value="vwc60">VWC a 60 cm + pioggia</option><option value="tri">Terne pioggia / VWC0 / suzione</option></select>
+      N. variabili <select id="cx-k"></select> Gruppo <select id="cx-g"></select> Cerca <input id="cx-q" placeholder="es. V_dVWC_60" size="14"></div>
+    <div id="cx-sum" class="plot" style="min-height:420px"></div>
+    <div class="grid g2"><div class="tw" id="cx-tab" style="max-height:480px"></div><div id="cx-gauge" class="plot"></div></div>
+  </div>
+  <div class="card" style="margin-top:12px">
     <h3>Tutti gli indicatori a 3 variabili (455 combinazioni, validazione leave-one-event-out)</h3>
     <p class="note">Variabili: 8 di pioggia, 5 di VWC0 antecedente, suzione NV 15 e 30 cm. Ogni combinazione è valutata separatamente; scegliere la migliore sugli stessi dati è ottimistico (confronta con le strategie "SEL" della tabella sopra).</p>
     <div class="ctl">Tipo <select id="tri-t"><option value="">tutti</option></select> Cerca <input id="tri-q" placeholder="es. NV_VWC0_15" size="14"></div>
@@ -345,6 +353,29 @@ function ind(){
   const miss=S.filter(x=>x.Y&&!x.alarm).map(x=>x.landslide);
   $("#ind-note").innerHTML=(miss.length?`Frane mancate: ${miss.join(", ")}. `:"Tutte le frane rilevate. ")+(ch.length?"Combinazioni scelte nei fold: "+ch.map(x=>`${x.combo} (${x.n_folds})`).join(" · "):"");
 }
+
+// ---------- combination explorer
+let CX=null;
+function cxInit(){fetch("combos.json").then(r=>r.json()).then(d=>{CX=d;["#cx-set","#cx-k","#cx-g"].forEach(x=>$(x).onchange=x==="#cx-set"?cxSet:cx);$("#cx-q").oninput=cx;cxSet()})}
+function cxSet(){const P=CX[$("#cx-set").value].pooled;
+  fill($("#cx-k"),[["","tutti"],...[...new Set(P.map(r=>r.k))].sort((a,b)=>a-b).map(k=>[k,k])]);
+  fill($("#cx-g"),[["","tutti"],...[...new Set(P.map(r=>r.group))].filter(Boolean).map(g=>[g,g])]);cx()}
+function cx(){
+  const set=CX[$("#cx-set").value],k=$("#cx-k").value,g=$("#cx-g").value,q=$("#cx-q").value.trim().toLowerCase();
+  const rows=set.pooled.filter(r=>(!k||r.k==k)&&(!g||r.group===g)&&(!q||r.combo.toLowerCase().includes(q)||lab(r.combo).toLowerCase().includes(q))).map(r=>({...r,label:lab(r.combo)}));
+  const ks=[...new Set(set.pooled.map(r=>r.k))].sort((a,b)=>a-b),grp=[...new Set(set.pooled.map(r=>r.group))];
+  const ref=I&&I.pooled?Object.fromEntries(I.pooled.map(r=>[r.strategy,r.TSS])):{};
+  Plotly.react("cx-sum",[...grp.map(gg=>{const d=set.pooled.filter(r=>r.group===gg);return {x:d.map(r=>r.k+(Math.random()-.5)*.5),y:d.map(r=>r.TSS),mode:"markers",type:"scattergl",name:gg||"combinazioni",text:d.map(r=>lab(r.combo)+`<br>TSS ${r.TSS.toFixed(2)} · ${r.TP}/18 frane · ${r.FP} falsi allarmi`),hoverinfo:"text",marker:{size:5,opacity:.6}}}),
+    {x:ks,y:ks.map(kk=>Math.max(...set.pooled.filter(r=>r.k===kk).map(r=>r.TSS))),mode:"lines+markers",name:"migliore per k",line:{color:css("--ink")}}],
+    lay({height:420,title:{text:set.label,font:{size:12}},xaxis:{title:"numero di variabili",dtick:1,gridcolor:css("--line")},yaxis:{title:"TSS (CV, 5 pluviometri)",gridcolor:css("--line")},
+      shapes:[["E","#c62828"],["E + NV VWC0 15","#2e6b4f"]].filter(([n])=>ref[n]!=null).map(([n,c])=>({type:"line",xref:"paper",x0:0,x1:1,y0:ref[n],y1:ref[n],line:{color:c,dash:"dash",width:1}})),
+      annotations:[["E","#c62828"],["E + NV VWC0 15","#2e6b4f"]].filter(([n])=>ref[n]!=null).map(([n,c])=>({xref:"paper",x:1,y:ref[n],text:`${n}: ${ref[n].toFixed(2)}`,showarrow:false,xanchor:"right",yanchor:"bottom",font:{size:10,color:c}}))}),cfg);
+  const show=c=>{const G=set.by_gauge.filter(r=>r.combo===c);
+    Plotly.react("cx-gauge",[{x:G.map(r=>r.gauge),y:G.map(r=>r.TSS),type:"bar",marker:{color:"#3f51b5"},text:G.map(r=>`TP ${r.TP} FN ${r.FN} FP ${r.FP}`),textposition:"outside"}],
+      lay({title:{text:lab(c),font:{size:11}},yaxis:{range:[-.2,1.1],title:"TSS (CV)",gridcolor:css("--line")}}),cfg)};
+  table($("#cx-tab"),rows,[["label","combinazione"],["k","k",0],["group","gruppo"],["TP","TP",0],["FN","FN",0],["FP","FP",0],["POD","POD"],["POFD","POFD"],["TSS","TSS"],["TSS_min","TSS min"]],{onRow:x=>show(x.combo)});
+  if(rows.length)show(rows[0].combo);
+}
 // ---------- init
 fetch("data.json").then(r=>r.json()).then(d=>{D=d;
   $("#tabs").innerHTML=TABS.map((t,i)=>`<button data-s="${t[0]}" class="${i?"":"on"}">${t[1]}</button>`).join("");
@@ -362,7 +393,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{D=d;
   const T=D.tables;
   table($("#t07"),T.T07_infiltration_V_vs_NV,[["pair","coppia"],["metric","metrica"],["n_V","n V",0],["n_NV","n NV",0],["median_V","mediana V"],["median_NV","mediana NV"],["RB_V_vs_NV","RB"],["MWU_p","p"]]);
   table($("#t08"),T.T08_V_vs_NV_paired_by_event,[["variable","var."],["depth_V","z V",0],["depth_NV","z NV",0],["n_events","n",0],["median_V","mediana V"],["median_NV","mediana NV"],["frac_events_V_lt_NV","frazione V&lt;NV"],["wilcoxon_p","p"]]);
-  kpis();ts();events();infil();lsec();heat();lstab();mvInit();indInit();
+  kpis();ts();events();infil();lsec();heat();lstab();mvInit();indInit();cxInit();
   $("#ts-g").onchange=ts;$("#ts-d").onchange=ts;
   $("#ev-s").onchange=()=>{dsel();events()};$("#ev-g").onchange=events;$("#ev-d").onchange=events;
   $("#inf-m").onchange=infil;["#mv-sc","#mv-fam","#mv-wt","#mv-cmp"].forEach(x=>$(x).onchange=mv);$("#mv-q").oninput=mv;$("#pv").onchange=infil;$("#ls-g").onchange=lsec;$("#ls-f").onchange=lsec;

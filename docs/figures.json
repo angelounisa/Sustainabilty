@@ -126,7 +126,12 @@
 },
 {
 "file": "Fig21_indicator_VWC60.png",
-"tab": null,
-"caption": "Fig21_indicator_VWC60"
+"tab": "s-ind",
+"caption": "Indicatori con il VWC a 60 cm (VWC0 e ΔVWC, V e NV): coppie con la pioggia e terne"
+},
+{
+"file": "Fig22_indicator_VWC_dVWC_combinations.png",
+"tab": "s-ind",
+"caption": "Tutte le 1013 combinazioni (k = 2–10) di VWC0 e ΔVWC nei siti V e NV"
 }
 ]
