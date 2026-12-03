@@ -1,0 +1,22 @@
+combo,k,families,TP,FN,FP,TN,POD,POFD,TSS,TSS_min,add
+NV_s0_30,1,S,17,1,33,153,0.9444,0.1774,0.767,0.5608,NV_s0_30
+NV_s0_30 + V_dVWC_60,2,ΔS,16,2,20,166,0.8889,0.1075,0.7814,0.4257,V_dVWC_60
+NV_s0_30 + V_dVWC_60 + P24h_mm,3,RΔS,15,3,11,175,0.8333,0.05914,0.7742,0.6154,P24h_mm
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35,4,RΔS,15,3,11,175,0.8333,0.05914,0.7742,0.6389,V_dVWC_35
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm,5,RΔS,15,3,11,175,0.8333,0.05914,0.7742,0.5608,A7d_mm
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15,6,RWΔS,15,3,16,170,0.8333,0.08602,0.7473,0.5068,NV_VWC0_15
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm,7,RWΔS,14,4,11,175,0.7778,0.05914,0.7186,0.5608,E_mm
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm,8,RWΔS,14,4,10,176,0.7778,0.05376,0.724,0.5878,P6h_mm
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15,9,RWΔS,14,4,10,176,0.7778,0.05376,0.724,0.5878,NV_s0_15
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30,10,RWΔS,14,4,8,178,0.7778,0.04301,0.7348,0.6389,NV_dVWC_30
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15,11,RWΔS,14,4,9,177,0.7778,0.04839,0.7294,0.6149,V_s0_15
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h,12,RWΔS,14,4,7,179,0.7778,0.03763,0.7401,0.6389,D_h
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h + Imax_mmh,13,RWΔS,14,4,7,179,0.7778,0.03763,0.7401,0.6389,Imax_mmh
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h + Imax_mmh + P3h_mm,14,RWΔS,13,5,6,180,0.7222,0.03226,0.69,0.6389,P3h_mm
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h + Imax_mmh + P3h_mm + A30d_mm,15,RWΔS,13,5,5,181,0.7222,0.02688,0.6953,0.6389,A30d_mm
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h + Imax_mmh + P3h_mm + A30d_mm + NV_dVWC_15,16,RWΔS,13,5,5,181,0.7222,0.02688,0.6953,0.6389,NV_dVWC_15
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h + Imax_mmh + P3h_mm + A30d_mm + NV_dVWC_15 + V_VWC0_35,17,RWΔS,13,5,5,181,0.7222,0.02688,0.6953,0.6389,V_VWC0_35
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h + Imax_mmh + P3h_mm + A30d_mm + NV_dVWC_15 + V_VWC0_35 + NV_dVWC_60,18,RWΔS,13,5,5,181,0.7222,0.02688,0.6953,0.6389,NV_dVWC_60
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h + Imax_mmh + P3h_mm + A30d_mm + NV_dVWC_15 + V_VWC0_35 + NV_dVWC_60 + NV_VWC0_30,19,RWΔS,13,5,7,179,0.7222,0.03763,0.6846,0.6389,NV_VWC0_30
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h + Imax_mmh + P3h_mm + A30d_mm + NV_dVWC_15 + V_VWC0_35 + NV_dVWC_60 + NV_VWC0_30 + NV_VWC0_60,20,RWΔS,13,5,8,178,0.7222,0.04301,0.6792,0.6154,NV_VWC0_60
+NV_s0_30 + V_dVWC_60 + P24h_mm + V_dVWC_35 + A7d_mm + NV_VWC0_15 + E_mm + P6h_mm + NV_s0_15 + NV_dVWC_30 + V_s0_15 + D_h + Imax_mmh + P3h_mm + A30d_mm + NV_dVWC_15 + V_VWC0_35 + NV_dVWC_60 + NV_VWC0_30 + NV_VWC0_60 + V_VWC0_60,21,RWΔS,13,5,13,173,0.7222,0.06989,0.6523,0.5833,V_VWC0_60

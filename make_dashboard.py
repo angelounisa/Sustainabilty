@@ -77,7 +77,13 @@ out = dict(
 json.dump(out, open(D / "data.json", "w"), separators=(",", ":"), allow_nan=False)
 # combination explorer (indicator, leave-one-event-out): three datasets
 def _comb(pooled, by_gauge, label):
-    p = pd.read_csv(P["tables"] / pooled); g = pd.read_csv(P["tables"] / by_gauge)
+    p = pd.read_csv(P["tables"] / pooled)
+    g = pd.read_csv(P["tables"] / by_gauge) if by_gauge else pd.DataFrame(columns=["gauge", "combo", "TP", "FN", "FP", "TN", "TSS"])
+    if "families" in p:
+        fam = {"R": "pioggia", "W": "VWC0", "Δ": "ΔVWC", "S": "suzione"}
+        p["type"] = p.families.apply(lambda f: " + ".join(fam[x] for x in f))
+    if "FAR" not in p:
+        p["FAR"] = p.FP / (p.TP + p.FP)
     if "k" not in p:
         p["k"] = p.combo.str.count(r" \+ ") + 1
     p["group"] = p[[c for c in ("type", "group") if c in p][0]] if any(c in p for c in ("type", "group")) else ""
@@ -87,6 +93,8 @@ combos = {"vwc": _comb("T25_indicator_VWC_dVWC_combinations.csv", "T25b_indicato
                        "Solo VWC0 e ΔVWC, V e NV (k = 2–10, 1013 combinazioni)"),
           "vwc60": _comb("T24_indicator_VWC60_combinations.csv", "T24b_indicator_VWC60_by_gauge.csv",
                          "Con VWC a 60 cm (VWC0/ΔVWC, V e NV) e pioggia (170 combinazioni)"),
+          "all": _comb("T26_indicator_all_families_k2-5.csv", None,
+                       "Tutte le famiglie: pioggia, VWC0, ΔVWC, suzione (k = 2–5, 27 874 combinazioni)"),
           "tri": _comb("T23_indicator_all_3var_pooled.csv", "T22_indicator_all_3var_by_gauge.csv",
                        "Tutte le terne pioggia / VWC0 / suzione (455)")}
 json.dump(combos, open(D / "combos.json", "w"), separators=(",", ":"), allow_nan=False)
@@ -120,6 +128,7 @@ CAPTIONS = {
     "Fig17_indicator_timeline_best": ("s-ind", "Valore dell'indicatore migliore evento per evento"),
     "Fig21_indicator_VWC60": ("s-ind", "Indicatori con il VWC a 60 cm (VWC0 e ΔVWC, V e NV): coppie con la pioggia e terne"),
     "Fig22_indicator_VWC_dVWC_combinations": ("s-ind", "Tutte le 1013 combinazioni (k = 2–10) di VWC0 e ΔVWC nei siti V e NV"),
+    "Fig23_indicator_all_families": ("s-ind", "Combinazioni di tutte le famiglie (pioggia, VWC0, ΔVWC, suzione): 27 874 con k = 2–5 e selezione progressiva fino a 21 variabili"),
 }
 present = {f.stem for f in P["figures"].glob("*.png")}
 missing = set(CAPTIONS) - present

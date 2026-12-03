@@ -139,9 +139,10 @@ p{margin:6px 0}
   <div class="card" style="margin-top:12px">
     <h3>Esplora le combinazioni di variabili</h3>
     <p class="note">Stesso indicatore e stessa validazione leave-one-event-out; 5 pluviometri sommati (18 eventi con frana, 186 senza). Le combinazioni migliori sono scelte sugli stessi dati: risultati ottimistici. Clicca una riga per vedere il TSS per pluviometro.</p>
-    <div class="ctl">Insieme <select id="cx-set"><option value="vwc">VWC0 e ΔVWC (V e NV), k = 2–10</option><option value="vwc60">VWC a 60 cm + pioggia</option><option value="tri">Terne pioggia / VWC0 / suzione</option></select>
+    <div class="ctl">Insieme <select id="cx-set"><option value="vwc">VWC0 e ΔVWC (V e NV), k = 2–10</option><option value="vwc60">VWC a 60 cm + pioggia</option><option value="tri">Terne pioggia / VWC0 / suzione</option><option value="all">Tutte le famiglie: pioggia + VWC0 + ΔVWC + suzione (k = 2–5)</option></select>
       N. variabili <select id="cx-k"></select> Gruppo <select id="cx-g"></select> Cerca <input id="cx-q" placeholder="es. V_dVWC_60" size="14"></div>
     <div id="cx-sum" class="plot" style="min-height:420px"></div>
+    <div id="cx-note" class="note"></div>
     <div class="grid g2"><div class="tw" id="cx-tab" style="max-height:480px"></div><div id="cx-gauge" class="plot"></div></div>
   </div>
   <div class="card" style="margin-top:12px">
@@ -371,9 +372,13 @@ function cx(){
       shapes:[["E","#c62828"],["E + NV VWC0 15","#2e6b4f"]].filter(([n])=>ref[n]!=null).map(([n,c])=>({type:"line",xref:"paper",x0:0,x1:1,y0:ref[n],y1:ref[n],line:{color:c,dash:"dash",width:1}})),
       annotations:[["E","#c62828"],["E + NV VWC0 15","#2e6b4f"]].filter(([n])=>ref[n]!=null).map(([n,c])=>({xref:"paper",x:1,y:ref[n],text:`${n}: ${ref[n].toFixed(2)}`,showarrow:false,xanchor:"right",yanchor:"bottom",font:{size:10,color:c}}))}),cfg);
   const show=c=>{const G=set.by_gauge.filter(r=>r.combo===c);
+    if(!G.length){const r=set.pooled.find(x=>x.combo===c);Plotly.react("cx-gauge",[{x:["TSS aggregato","TSS peggior pluviometro"],y:[r.TSS,r.TSS_min],type:"bar",marker:{color:["#3f51b5","#9e9e9e"]},text:[`TP ${r.TP} FN ${r.FN} FP ${r.FP}`,""],textposition:"outside"}],
+      lay({title:{text:lab(c),font:{size:11}},yaxis:{range:[-.2,1.1],title:"TSS (CV)",gridcolor:css("--line")}}),cfg);return}
     Plotly.react("cx-gauge",[{x:G.map(r=>r.gauge),y:G.map(r=>r.TSS),type:"bar",marker:{color:"#3f51b5"},text:G.map(r=>`TP ${r.TP} FN ${r.FN} FP ${r.FP}`),textposition:"outside"}],
       lay({title:{text:lab(c),font:{size:11}},yaxis:{range:[-.2,1.1],title:"TSS (CV)",gridcolor:css("--line")}}),cfg)};
-  table($("#cx-tab"),rows,[["label","combinazione"],["k","k",0],["group","gruppo"],["TP","TP",0],["FN","FN",0],["FP","FP",0],["POD","POD"],["POFD","POFD"],["TSS","TSS"],["TSS_min","TSS min"]],{onRow:x=>show(x.combo)});
+  rows.sort((x,y)=>y.TSS-x.TSS);
+  $("#cx-note").textContent=rows.length>500?`Mostrate le prime 500 di ${rows.length} combinazioni (per TSS); usa i filtri per restringere.`:`${rows.length} combinazioni.`;
+  table($("#cx-tab"),rows.slice(0,500),[["label","combinazione"],["k","k",0],["group","gruppo"],["TP","TP",0],["FN","FN",0],["FP","FP",0],["POD","POD"],["POFD","POFD"],["TSS","TSS"],["TSS_min","TSS min"]],{onRow:x=>show(x.combo)});
   if(rows.length)show(rows[0].combo);
 }
 // ---------- init
