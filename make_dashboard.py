@@ -84,9 +84,12 @@ def _comb(pooled, by_gauge, label):
         p["type"] = p.families.apply(lambda f: " + ".join(fam[x] for x in f))
     if "FAR" not in p:
         p["FAR"] = p.FP / (p.TP + p.FP)
+    if "family_label" in p:
+        p["group"] = p.family.astype(str) + ") " + p.family_label
     if "k" not in p:
         p["k"] = p.combo.str.count(r" \+ ") + 1
-    p["group"] = p[[c for c in ("type", "group") if c in p][0]] if any(c in p for c in ("type", "group")) else ""
+    if "family_label" not in p:
+        p["group"] = p[[c for c in ("type", "group") if c in p][0]] if any(c in p for c in ("type", "group")) else ""
     return dict(label=label, pooled=records(p[["combo", "k", "group", "TP", "FN", "FP", "TN", "POD", "POFD", "FAR", "TSS", "TSS_min"]]),
                 by_gauge=records(g[["gauge", "combo", "TP", "FN", "FP", "TN", "TSS"]]))
 combos = {"vwc": _comb("T25_indicator_VWC_dVWC_combinations.csv", "T25b_indicator_VWC_dVWC_by_gauge.csv",
@@ -95,6 +98,8 @@ combos = {"vwc": _comb("T25_indicator_VWC_dVWC_combinations.csv", "T25b_indicato
                          "Con VWC a 60 cm (VWC0/ΔVWC, V e NV) e pioggia (170 combinazioni)"),
           "all": _comb("T26_indicator_all_families_k2-5.csv", None,
                        "Tutte le famiglie: pioggia, VWC0, ΔVWC, suzione (k = 2–5, 27 874 combinazioni)"),
+          "fam": _comb("T27_indicator_families.csv", "T27b_indicator_families_by_gauge.csv",
+                       "16 famiglie predefinite: E/Imax + D + pioggia antecedente + VWC0/ΔVWC (160 combinazioni)"),
           "tri": _comb("T23_indicator_all_3var_pooled.csv", "T22_indicator_all_3var_by_gauge.csv",
                        "Tutte le terne pioggia / VWC0 / suzione (455)")}
 json.dump(combos, open(D / "combos.json", "w"), separators=(",", ":"), allow_nan=False)
@@ -128,6 +133,7 @@ CAPTIONS = {
     "Fig17_indicator_timeline_best": ("s-ind", "Valore dell'indicatore migliore evento per evento"),
     "Fig21_indicator_VWC60": ("s-ind", "Indicatori con il VWC a 60 cm (VWC0 e ΔVWC, V e NV): coppie con la pioggia e terne"),
     "Fig22_indicator_VWC_dVWC_combinations": ("s-ind", "Tutte le 1013 combinazioni (k = 2–10) di VWC0 e ΔVWC nei siti V e NV"),
+    "Fig24_indicator_families": ("s-ind", "16 famiglie predefinite (E/Imax + D, pioggia antecedente, VWC0/ΔVWC per sensore): tutte le 160 combinazioni e mappe sensore × finestra"),
     "Fig23_indicator_all_families": ("s-ind", "Combinazioni di tutte le famiglie (pioggia, VWC0, ΔVWC, suzione): 27 874 con k = 2–5 e selezione progressiva fino a 21 variabili"),
 }
 present = {f.stem for f in P["figures"].glob("*.png")}

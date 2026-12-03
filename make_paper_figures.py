@@ -422,6 +422,65 @@ def fig11():
     save(fig, "Fig11_indicator_performance")
 
 
+# ------------------------------------------------------------------ Fig 12 (16 predefined families)
+def fig12():
+    R = pd.read_csv(P["tables"] / "T27_indicator_families.csv")
+    ref = pd.read_csv(P["tables"] / "T20_indicator_performance_pooled.csv").set_index("strategy").TSS
+    SENS = ["NV_15", "NV_30", "NV_60", "V_35", "V_60"]; ANT = ["A3d_mm", "A7d_mm", "A14d_mm", "A30d_mm"]
+    SC = dict(zip(SENS, ["#1f77b4", "#ff7f0e", "#6a3d9a", "#2ca02c", "#d62728"]))
+    MK = {"": "o", "A3d_mm": "v", "A7d_mm": "s", "A14d_mm": "D", "A30d_mm": "^"}
+    AL = {"A3d_mm": "$A_{3d}$", "A7d_mm": "$A_{7d}$", "A14d_mm": "$A_{14d}$", "A30d_mm": "$A_{30d}$"}
+    SL = {"NV_15": "NV 15", "NV_30": "NV 30", "NV_60": "NV 60", "V_35": "V 35", "V_60": "V 60"}
+    flab = R.drop_duplicates("family").set_index("family").family_label
+    def tex(l):
+        return (l.replace("I + ", "$I_{max}$ + ").replace("VWC0", "VWC$_0$").replace(" + A", " + $A$"))
+    fig = plt.figure(figsize=(W, 10.4))
+    gs = fig.add_gridspec(3, 3, height_ratios=[2.1, 1, 1], hspace=.68, wspace=.18)
+    a = fig.add_subplot(gs[0, :])
+    rng = np.random.default_rng(2)
+    fams = list(range(1, 17))
+    for f in fams:
+        d = R[R.family == f]; y0 = 17 - f
+        for r in d.itertuples():
+            a.scatter(r.TSS, y0 + rng.uniform(-.22, .22), s=22, marker=MK[r.window if isinstance(r.window, str) else ""],
+                      color=SC.get(r.sensor, "#555555") if isinstance(r.sensor, str) else "#555555",
+                      edgecolor="k", lw=.3, zorder=3, alpha=.9)
+        b = d.loc[d.TSS.idxmax()]
+        a.scatter(b.TSS, y0, s=110, facecolor="none", edgecolor="k", lw=1.1, zorder=4)
+        a.text(1.005, y0, f"{b.TSS:.2f} ({int(b.TP)}/18, {int(b.FP)} FA)", va="center", fontsize=7, transform=a.get_yaxis_transform())
+    a.set_yticks([17 - f for f in fams], [f"({f}) {tex(flab[f])}" for f in fams], fontsize=7.5)
+    a.set_ylim(.4, 16.6); a.set_xlim(.35, 0.85)
+    for nm, col, ls, lb in [("E", "#c62828", "--", "E alone"), ("E + NV VWC0 15", "#2e6b4f", "-.", "E + VWC$_0$ NV 15")]:
+        a.axvline(ref[nm], color=col, ls=ls, lw=1, label=f"{lb}: {ref[nm]:.2f}")
+    a.set_xlabel("pooled TSS (leave-one-event-out, 5 gauges)")
+    a.text(1.005, 16.85, "best: TSS (LS detected, false alarms)", fontsize=7, transform=a.get_yaxis_transform(), va="bottom")
+    h = [Line2D([], [], marker="o", ls="", color=SC[s_], mec="k", mew=.3, label=f"sensor {SL[s_]} cm") for s_ in SENS]
+    h += [Line2D([], [], marker="o", ls="", color="#555555", mec="k", mew=.3, label="no soil variable")]
+    h += [Line2D([], [], marker=MK[k_], ls="", color="w", mec="k", label=lb) for k_, lb in
+          [("", "no antecedent rain")] + [(k_, AL[k_]) for k_ in ANT]]
+    h += [Line2D([], [], marker="o", ls="", mfc="none", mec="k", ms=9, label="best of family")]
+    h += a.get_legend_handles_labels()[0][-2:]
+    a.legend(handles=h, loc="upper center", bbox_to_anchor=(.45, -.16), ncol=5, fontsize=7)
+    panel(a, "a", x=-.33, y=1.0)
+    from matplotlib.colors import LinearSegmentedColormap
+    cmap = LinearSegmentedColormap.from_list("ryg", ["#c62828", "#fdd835", "#1b7f3b"])
+    for i, f in enumerate([10, 11, 12, 13, 14, 16]):
+        ax = fig.add_subplot(gs[1 + i // 3, i % 3])
+        d = R[R.family == f].set_index(["sensor", "window"]).TSS
+        M = np.array([[d.loc[(s_, a_)] for a_ in ANT] for s_ in SENS])
+        im = ax.imshow(M, cmap=cmap, vmin=.4, vmax=.8, aspect="auto")
+        for r_ in range(len(SENS)):
+            for c_ in range(len(ANT)):
+                ax.text(c_, r_, f"{M[r_, c_]:.2f}", ha="center", va="center", fontsize=7)
+        ax.set_xticks(range(4), [AL[k_] for k_ in ANT], fontsize=7)
+        ax.set_yticks(range(5), [SL[s_] for s_ in SENS] if i % 3 == 0 else [], fontsize=7)
+        ax.grid(False)
+        ax.set_title(f"({f}) {tex(flab[f])}", fontsize=7.5)
+    cax = fig.add_axes([.93, .08, .012, .38]); cb = fig.colorbar(im, cax=cax); cb.set_label("pooled TSS")
+    fig.text(.01, .43, "(b)", fontweight="bold", fontsize=10)
+    save(fig, "Fig12_indicator_families")
+
+
 if __name__ == "__main__":
     shutil.copy("/home/claude/docs/img/Chapter_2.docx/word/media/image1.png", OUT / "Fig01_study_area.png")
-    fig2(); fig3(); fig4(); fig5(); fig6(); fig7(); fig8(); fig9(); fig10(); fig11()
+    fig2(); fig3(); fig4(); fig5(); fig6(); fig7(); fig8(); fig9(); fig10(); fig11(); fig12()

@@ -88,7 +88,7 @@ C.push(...table("Symbols, variable names in the data tables and code, units and 
    ["π̃", "median_pct", "%", "Median percentile of landslide events in the pooled distribution"],
    ["τ*", "threshold", "variable unit", "Youden-optimal threshold; direction ≥ or ≤ in column direction"],
    ["D_{M}", "D_M", "–", "Mahalanobis distance from non-triggering events (Eq. 6)"],
-   ["I", "score", "0–100", "Multi-variable indicator: mean oriented percentile (Eq. 7)"],
+   ["I", "score", "0–100", "Multi-variable indicator: mean oriented percentile (Eq. 9)"],
    ["τ", "tau", "0–100", "Alarm threshold of the indicator (Youden, recomputed in each fold)"]],
   [1.3, 2.0, 1.1, 4.0], { size: 19, leftCols: [1, 3] }));
 
@@ -140,7 +140,7 @@ C.push(BUL(`[b]Rank-biserial correlation[/b] RB = 2·AUC − 1, in [−1, 1]: po
 C.push(BUL(`[b]Median percentile[/b] π̃: median over the triggering events of their empirical percentile in the pooled distribution of the gauge; for variables with lower values in triggering events 100 − π̃ is reported, so that π̃ close to 100 always means "extreme in the critical direction".`));
 C.push(BUL(`[b]Youden threshold[/b] τ* maximising J = TPR − FPR over the observed values; recall = TPR(τ*). The direction of the rule (≥ or ≤) follows the observed AUC; the column physics_consistent flags whether it agrees with the expected physical direction (higher rainfall, water content and ΔVWC; lower suction).`));
 C.push(BUL(`[b]Mahalanobis distance[/b] D_{M} (Eq. 6), with mean vector and covariance matrix estimated from non-triggering events; under multivariate normality D_{M}^{2} follows a χ^{2} distribution with k degrees of freedom, giving the 95% threshold (χ^{2}_{3,0.95})^{1/2} = 2.80. D_{M} is non-directional.`));
-C.push(BUL(`[b]Indicator[/b] I (Eq. 7) and alarm rule I ≥ τ. Contingency-table scores: POD = TP/(TP + FN), POFD = FP/(FP + TN), FAR = FP/(TP + FP), TSS = POD − POFD, CSI = TP/(TP + FN + FP). TSS = 1 for a perfect rule and 0 for a rule with no skill.`));
+C.push(BUL(`[b]Indicator[/b] I (Eqs. 7–9) and alarm rule I ≥ τ. Contingency-table scores: POD = TP/(TP + FN), POFD = FP/(FP + TN), FAR = FP/(TP + FP), TSS = POD − POFD, CSI = TP/(TP + FN + FP). TSS = 1 for a perfect rule and 0 for a rule with no skill.`));
 C.push(BUL(`[b]Leave-one-event-out cross-validation[/b]: for each event, the reference distributions of non-triggering events and the threshold are computed without that event, which is then classified. In the SEL strategies the combination of variables is also chosen without the event (highest training AUC among the candidates of the family).`));
 C.push(P(`In all tables the 5 gauges are analysed separately. Pooled scores sum the contingency tables of the five gauges; since the gauges share the same landslides and soil data, they are not independent replicates.`));
 
@@ -181,6 +181,10 @@ C.push(...figure("FigS6_all_three_variable_indicators.png", `(a) Pooled cross-va
 C.push(...table("The 20 best three-variable indicators (pooled, cross-validated).",
   ["Variables", "Type", "TP", "FN", "FP", "POD", "POFD", "TSS", "TSS min"], D.tri,
   [3.6, 1.6, .4, .4, .4, .55, .55, .55, .6], { size: 15, leftCols: [1] }));
+
+C.push(...table("Cross-validated performance of all 160 combinations of the 16 predefined families (Section 4.6 of the main text), five gauges pooled (18 triggering, 186 non-triggering events). VWC_{0}/ΔVWC: sensor site and depth (cm).",
+  ["Family", "Variables", "TP", "FN", "FP", "POD", "POFD", "TSS", "TSS min"], D.families,
+  [.6, 3.6, .45, .45, .45, .55, .6, .55, .6], { size: 15, leftCols: [1] }));
 
 // ------------------------------------------------------------------ S7 reproducibility
 C.push(H1("S7. Data, code and reproducibility"));

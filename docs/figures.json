@@ -135,6 +135,11 @@
 "caption": "Tutte le 1013 combinazioni (k = 2–10) di VWC0 e ΔVWC nei siti V e NV"
 },
 {
+"file": "Fig24_indicator_families.png",
+"tab": "s-ind",
+"caption": "16 famiglie predefinite (E/Imax + D, pioggia antecedente, VWC0/ΔVWC per sensore): tutte le 160 combinazioni e mappe sensore × finestra"
+},
+{
 "file": "Fig23_indicator_all_families.png",
 "tab": "s-ind",
 "caption": "Combinazioni di tutte le famiglie (pioggia, VWC0, ΔVWC, suzione): 27 874 con k = 2–5 e selezione progressiva fino a 21 variabili"

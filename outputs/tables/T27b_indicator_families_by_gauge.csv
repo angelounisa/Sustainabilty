@@ -1,0 +1,801 @@
+family,combo,gauge,n,TP,FN,FP,TN,TSS,tau_median
+1,E_mm + D_h,Albori,42,3,1,7,31,0.5658,81.08
+1,E_mm + D_h,Cetara,40,3,1,4,32,0.6389,82.86
+1,E_mm + D_h,Cetara S.C.,41,3,1,2,35,0.6959,90.28
+1,E_mm + D_h,Dragonea,42,2,1,8,31,0.4615,75
+1,E_mm + D_h,Salerno G.C.,39,2,1,1,35,0.6389,87.14
+2,E_mm + D_h + A3d_mm,Albori,42,3,1,2,36,0.6974,85.59
+2,E_mm + D_h + A3d_mm,Cetara,40,3,1,3,33,0.6667,84.76
+2,E_mm + D_h + A3d_mm,Cetara S.C.,41,4,0,2,35,0.9459,85.19
+2,E_mm + D_h + A3d_mm,Dragonea,42,2,1,3,36,0.5897,83.33
+2,E_mm + D_h + A3d_mm,Salerno G.C.,39,2,1,2,34,0.6111,85.71
+2,E_mm + D_h + A7d_mm,Albori,42,3,1,2,36,0.6974,84.68
+2,E_mm + D_h + A7d_mm,Cetara,40,3,1,1,35,0.7222,84.76
+2,E_mm + D_h + A7d_mm,Cetara S.C.,41,3,1,5,32,0.6149,78.7
+2,E_mm + D_h + A7d_mm,Dragonea,42,2,1,2,37,0.6154,83.33
+2,E_mm + D_h + A7d_mm,Salerno G.C.,39,2,1,0,36,0.6667,85.71
+2,E_mm + D_h + A14d_mm,Albori,42,3,1,2,36,0.6974,83.78
+2,E_mm + D_h + A14d_mm,Cetara,40,3,1,2,34,0.6944,83.33
+2,E_mm + D_h + A14d_mm,Cetara S.C.,41,4,0,1,36,0.973,87.96
+2,E_mm + D_h + A14d_mm,Dragonea,42,2,1,3,36,0.5897,79.49
+2,E_mm + D_h + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,81.48
+2,E_mm + D_h + A30d_mm,Albori,42,3,1,4,34,0.6447,75.68
+2,E_mm + D_h + A30d_mm,Cetara,40,3,1,6,30,0.5833,73.33
+2,E_mm + D_h + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,79.63
+2,E_mm + D_h + A30d_mm,Dragonea,42,2,1,7,32,0.4872,74.56
+2,E_mm + D_h + A30d_mm,Salerno G.C.,39,2,1,3,33,0.5833,75.24
+3,Imax_mmh + D_h,Albori,42,3,1,5,33,0.6184,72.37
+3,Imax_mmh + D_h,Cetara,40,3,1,3,33,0.6667,77.14
+3,Imax_mmh + D_h,Cetara S.C.,41,3,1,2,35,0.6959,88.89
+3,Imax_mmh + D_h,Dragonea,42,2,1,5,34,0.5385,73.68
+3,Imax_mmh + D_h,Salerno G.C.,39,2,1,6,30,0.5,72.86
+4,Imax_mmh + D_h + A3d_mm,Albori,42,3,1,4,34,0.6447,79.82
+4,Imax_mmh + D_h + A3d_mm,Cetara,40,3,1,3,33,0.6667,83.81
+4,Imax_mmh + D_h + A3d_mm,Cetara S.C.,41,3,1,2,35,0.6959,81.08
+4,Imax_mmh + D_h + A3d_mm,Dragonea,42,2,1,3,36,0.5897,82.46
+4,Imax_mmh + D_h + A3d_mm,Salerno G.C.,39,2,1,2,34,0.6111,80.95
+4,Imax_mmh + D_h + A7d_mm,Albori,42,3,1,2,36,0.6974,81.58
+4,Imax_mmh + D_h + A7d_mm,Cetara,40,4,0,0,36,1,84.76
+4,Imax_mmh + D_h + A7d_mm,Cetara S.C.,41,3,1,5,32,0.6149,74.07
+4,Imax_mmh + D_h + A7d_mm,Dragonea,42,2,1,2,37,0.6154,82.46
+4,Imax_mmh + D_h + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,81.9
+4,Imax_mmh + D_h + A14d_mm,Albori,42,3,1,2,36,0.6974,78.22
+4,Imax_mmh + D_h + A14d_mm,Cetara,40,3,1,2,34,0.6944,80.56
+4,Imax_mmh + D_h + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,83.78
+4,Imax_mmh + D_h + A14d_mm,Dragonea,42,2,1,3,36,0.5897,78.95
+4,Imax_mmh + D_h + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,78.1
+4,Imax_mmh + D_h + A30d_mm,Albori,42,3,1,3,35,0.6711,76.58
+4,Imax_mmh + D_h + A30d_mm,Cetara,40,3,1,3,33,0.6667,73.33
+4,Imax_mmh + D_h + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,78.7
+4,Imax_mmh + D_h + A30d_mm,Dragonea,42,2,1,4,35,0.5641,73.68
+4,Imax_mmh + D_h + A30d_mm,Salerno G.C.,39,2,1,3,33,0.5833,75.24
+5,E_mm + D_h + NV_VWC0_15,Albori,42,3,1,2,36,0.6974,81.08
+5,E_mm + D_h + NV_VWC0_15,Cetara,40,3,1,1,35,0.7222,83.81
+5,E_mm + D_h + NV_VWC0_15,Cetara S.C.,41,3,1,4,33,0.6419,80.56
+5,E_mm + D_h + NV_VWC0_15,Dragonea,42,2,1,4,35,0.5641,77.49
+5,E_mm + D_h + NV_VWC0_15,Salerno G.C.,39,2,1,1,35,0.6389,84.76
+5,E_mm + D_h + NV_VWC0_30,Albori,42,3,1,4,34,0.6447,79.28
+5,E_mm + D_h + NV_VWC0_30,Cetara,40,3,1,1,35,0.7222,82.16
+5,E_mm + D_h + NV_VWC0_30,Cetara S.C.,41,3,1,4,33,0.6419,79.63
+5,E_mm + D_h + NV_VWC0_30,Dragonea,42,2,1,6,33,0.5128,76.07
+5,E_mm + D_h + NV_VWC0_30,Salerno G.C.,39,2,1,3,33,0.5833,81.9
+5,E_mm + D_h + NV_VWC0_60,Albori,42,3,1,10,28,0.4868,69.37
+5,E_mm + D_h + NV_VWC0_60,Cetara,40,3,1,7,29,0.5556,73.33
+5,E_mm + D_h + NV_VWC0_60,Cetara S.C.,41,3,1,6,31,0.5878,74.07
+5,E_mm + D_h + NV_VWC0_60,Dragonea,42,2,1,10,29,0.4103,65.79
+5,E_mm + D_h + NV_VWC0_60,Salerno G.C.,39,2,1,5,31,0.5278,73.33
+5,E_mm + D_h + V_VWC0_35,Albori,42,3,1,8,30,0.5395,71.17
+5,E_mm + D_h + V_VWC0_35,Cetara,40,3,1,7,29,0.5556,74.29
+5,E_mm + D_h + V_VWC0_35,Cetara S.C.,41,3,1,5,32,0.6149,76.85
+5,E_mm + D_h + V_VWC0_35,Dragonea,42,2,1,9,30,0.4359,67.54
+5,E_mm + D_h + V_VWC0_35,Salerno G.C.,39,2,1,5,31,0.5278,74.29
+5,E_mm + D_h + V_VWC0_60,Albori,42,2,2,2,36,0.4474,88.29
+5,E_mm + D_h + V_VWC0_60,Cetara,40,3,1,1,35,0.7222,87.62
+5,E_mm + D_h + V_VWC0_60,Cetara S.C.,41,3,1,11,26,0.4527,63.89
+5,E_mm + D_h + V_VWC0_60,Dragonea,42,2,1,0,39,0.6667,92.11
+5,E_mm + D_h + V_VWC0_60,Salerno G.C.,39,2,1,1,35,0.6389,91.43
+6,E_mm + D_h + NV_dVWC_15,Albori,42,3,1,8,30,0.5395,75.44
+6,E_mm + D_h + NV_dVWC_15,Cetara,40,3,1,7,29,0.5556,79.05
+6,E_mm + D_h + NV_dVWC_15,Cetara S.C.,41,3,1,6,31,0.5878,82.41
+6,E_mm + D_h + NV_dVWC_15,Dragonea,42,2,1,10,29,0.4103,70.13
+6,E_mm + D_h + NV_dVWC_15,Salerno G.C.,39,2,1,7,29,0.4722,79.05
+6,E_mm + D_h + NV_dVWC_30,Albori,42,3,1,5,33,0.6184,81.08
+6,E_mm + D_h + NV_dVWC_30,Cetara,40,3,1,5,31,0.6111,80.95
+6,E_mm + D_h + NV_dVWC_30,Cetara S.C.,41,3,1,3,34,0.6689,87.96
+6,E_mm + D_h + NV_dVWC_30,Dragonea,42,2,1,7,32,0.4872,77.19
+6,E_mm + D_h + NV_dVWC_30,Salerno G.C.,39,2,1,3,33,0.5833,84.76
+6,E_mm + D_h + NV_dVWC_60,Albori,42,3,1,4,34,0.6447,81.98
+6,E_mm + D_h + NV_dVWC_60,Cetara,40,3,1,5,31,0.6111,81.9
+6,E_mm + D_h + NV_dVWC_60,Cetara S.C.,41,3,1,2,35,0.6959,88.89
+6,E_mm + D_h + NV_dVWC_60,Dragonea,42,2,1,7,32,0.4872,78.07
+6,E_mm + D_h + NV_dVWC_60,Salerno G.C.,39,2,1,3,33,0.5833,85.71
+6,E_mm + D_h + V_dVWC_35,Albori,42,3,1,5,33,0.6184,81.08
+6,E_mm + D_h + V_dVWC_35,Cetara,40,3,1,6,30,0.5833,80
+6,E_mm + D_h + V_dVWC_35,Cetara S.C.,41,3,1,1,36,0.723,90.74
+6,E_mm + D_h + V_dVWC_35,Dragonea,42,2,1,7,32,0.4872,79.82
+6,E_mm + D_h + V_dVWC_35,Salerno G.C.,39,2,1,2,34,0.6111,85.71
+6,E_mm + D_h + V_dVWC_60,Albori,42,3,1,3,35,0.6711,83.78
+6,E_mm + D_h + V_dVWC_60,Cetara,40,3,1,4,32,0.6389,82.86
+6,E_mm + D_h + V_dVWC_60,Cetara S.C.,41,3,1,1,36,0.723,93.52
+6,E_mm + D_h + V_dVWC_60,Dragonea,42,2,1,4,35,0.5641,83.33
+6,E_mm + D_h + V_dVWC_60,Salerno G.C.,39,2,1,1,35,0.6389,89.52
+7,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15,Albori,42,3,1,5,33,0.6184,77.03
+7,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15,Cetara,40,3,1,3,33,0.6667,79.93
+7,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15,Cetara S.C.,41,3,1,2,35,0.6959,81.76
+7,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15,Dragonea,42,2,1,10,29,0.4103,73.03
+7,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15,Salerno G.C.,39,2,1,3,33,0.5833,80
+7,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30,Albori,42,3,1,3,35,0.6711,80.33
+7,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30,Cetara,40,3,1,2,34,0.6944,82.04
+7,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30,Cetara S.C.,41,3,1,1,36,0.723,84.03
+7,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30,Dragonea,42,2,1,5,34,0.5385,77.6
+7,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30,Salerno G.C.,39,2,1,3,33,0.5833,82.14
+7,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60,Albori,42,3,1,8,30,0.5395,72.97
+7,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60,Cetara,40,3,1,7,29,0.5556,75.71
+7,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60,Cetara S.C.,41,3,1,5,32,0.6149,77.08
+7,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60,Dragonea,42,2,1,9,30,0.4359,70.39
+7,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60,Salerno G.C.,39,2,1,5,31,0.5278,75.71
+7,E_mm + D_h + V_dVWC_35 + V_VWC0_35,Albori,42,3,1,8,30,0.5395,75.68
+7,E_mm + D_h + V_dVWC_35 + V_VWC0_35,Cetara,40,3,1,5,31,0.6111,77.86
+7,E_mm + D_h + V_dVWC_35 + V_VWC0_35,Cetara S.C.,41,3,1,4,33,0.6419,80.56
+7,E_mm + D_h + V_dVWC_35 + V_VWC0_35,Dragonea,42,2,1,7,32,0.4872,73.03
+7,E_mm + D_h + V_dVWC_35 + V_VWC0_35,Salerno G.C.,39,2,1,5,31,0.5278,77.86
+7,E_mm + D_h + V_dVWC_60 + V_VWC0_60,Albori,42,3,1,9,29,0.5132,68.24
+7,E_mm + D_h + V_dVWC_60 + V_VWC0_60,Cetara,40,3,1,8,28,0.5278,70.71
+7,E_mm + D_h + V_dVWC_60 + V_VWC0_60,Cetara S.C.,41,3,1,7,30,0.5608,72.92
+7,E_mm + D_h + V_dVWC_60 + V_VWC0_60,Dragonea,42,2,1,10,29,0.4103,65.79
+7,E_mm + D_h + V_dVWC_60 + V_VWC0_60,Salerno G.C.,39,2,1,7,29,0.4722,71.43
+8,Imax_mmh + D_h + NV_dVWC_15,Albori,42,3,1,7,31,0.5658,71.17
+8,Imax_mmh + D_h + NV_dVWC_15,Cetara,40,3,1,4,32,0.6389,76.85
+8,Imax_mmh + D_h + NV_dVWC_15,Cetara S.C.,41,3,1,5,32,0.6149,81.48
+8,Imax_mmh + D_h + NV_dVWC_15,Dragonea,42,2,1,7,32,0.4872,69.3
+8,Imax_mmh + D_h + NV_dVWC_15,Salerno G.C.,39,2,1,7,29,0.4722,71.43
+8,Imax_mmh + D_h + NV_dVWC_30,Albori,42,3,1,4,34,0.6447,75.44
+8,Imax_mmh + D_h + NV_dVWC_30,Cetara,40,3,1,5,31,0.6111,77.78
+8,Imax_mmh + D_h + NV_dVWC_30,Cetara S.C.,41,4,0,3,34,0.9189,87.04
+8,Imax_mmh + D_h + NV_dVWC_30,Dragonea,42,2,1,6,33,0.5128,77.06
+8,Imax_mmh + D_h + NV_dVWC_30,Salerno G.C.,39,2,1,5,31,0.5278,75.24
+8,Imax_mmh + D_h + NV_dVWC_60,Albori,42,3,1,5,33,0.6184,76.32
+8,Imax_mmh + D_h + NV_dVWC_60,Cetara,40,3,1,4,32,0.6389,78.4
+8,Imax_mmh + D_h + NV_dVWC_60,Cetara S.C.,41,4,0,2,35,0.9459,87.96
+8,Imax_mmh + D_h + NV_dVWC_60,Dragonea,42,2,1,5,34,0.5385,77.78
+8,Imax_mmh + D_h + NV_dVWC_60,Salerno G.C.,39,2,1,5,31,0.5278,76.19
+8,Imax_mmh + D_h + V_dVWC_35,Albori,42,3,1,6,32,0.5921,73.87
+8,Imax_mmh + D_h + V_dVWC_35,Cetara,40,3,1,5,31,0.6111,76.85
+8,Imax_mmh + D_h + V_dVWC_35,Cetara S.C.,41,3,1,3,34,0.6689,86.11
+8,Imax_mmh + D_h + V_dVWC_35,Dragonea,42,2,1,5,34,0.5385,78.35
+8,Imax_mmh + D_h + V_dVWC_35,Salerno G.C.,39,2,1,6,30,0.5,73.33
+8,Imax_mmh + D_h + V_dVWC_60,Albori,42,3,1,3,35,0.6711,76.58
+8,Imax_mmh + D_h + V_dVWC_60,Cetara,40,3,1,4,32,0.6389,79.34
+8,Imax_mmh + D_h + V_dVWC_60,Cetara S.C.,41,3,1,1,36,0.723,87.96
+8,Imax_mmh + D_h + V_dVWC_60,Dragonea,42,3,0,2,37,0.9487,82.46
+8,Imax_mmh + D_h + V_dVWC_60,Salerno G.C.,39,2,1,4,32,0.5556,77.14
+9,Imax_mmh + D_h + NV_VWC0_15,Albori,42,3,1,1,37,0.7237,78.95
+9,Imax_mmh + D_h + NV_VWC0_15,Cetara,40,3,1,2,34,0.6944,81.9
+9,Imax_mmh + D_h + NV_VWC0_15,Cetara S.C.,41,3,1,4,33,0.6419,75.93
+9,Imax_mmh + D_h + NV_VWC0_15,Dragonea,42,2,1,2,37,0.6154,77.19
+9,Imax_mmh + D_h + NV_VWC0_15,Salerno G.C.,39,2,1,2,34,0.6111,78.1
+9,Imax_mmh + D_h + NV_VWC0_30,Albori,42,3,1,2,36,0.6974,78.22
+9,Imax_mmh + D_h + NV_VWC0_30,Cetara,40,3,1,2,34,0.6944,81.22
+9,Imax_mmh + D_h + NV_VWC0_30,Cetara S.C.,41,3,1,4,33,0.6419,75
+9,Imax_mmh + D_h + NV_VWC0_30,Dragonea,42,2,1,3,36,0.5897,75.44
+9,Imax_mmh + D_h + NV_VWC0_30,Salerno G.C.,39,2,1,3,33,0.5833,77.14
+9,Imax_mmh + D_h + NV_VWC0_60,Albori,42,3,1,5,33,0.6184,70.27
+9,Imax_mmh + D_h + NV_VWC0_60,Cetara,40,3,1,4,32,0.6389,73.33
+9,Imax_mmh + D_h + NV_VWC0_60,Cetara S.C.,41,3,1,4,33,0.6419,73.15
+9,Imax_mmh + D_h + NV_VWC0_60,Dragonea,42,2,1,6,33,0.5128,64.91
+9,Imax_mmh + D_h + NV_VWC0_60,Salerno G.C.,39,2,1,3,33,0.5833,73.33
+9,Imax_mmh + D_h + V_VWC0_35,Albori,42,3,1,4,34,0.6447,72.07
+9,Imax_mmh + D_h + V_VWC0_35,Cetara,40,3,1,3,33,0.6667,74.29
+9,Imax_mmh + D_h + V_VWC0_35,Cetara S.C.,41,3,1,4,33,0.6419,75.93
+9,Imax_mmh + D_h + V_VWC0_35,Dragonea,42,2,1,6,33,0.5128,66.67
+9,Imax_mmh + D_h + V_VWC0_35,Salerno G.C.,39,2,1,3,33,0.5833,74.29
+9,Imax_mmh + D_h + V_VWC0_60,Albori,42,3,1,11,27,0.4605,58.56
+9,Imax_mmh + D_h + V_VWC0_60,Cetara,40,3,1,9,27,0.5,60.95
+9,Imax_mmh + D_h + V_VWC0_60,Cetara S.C.,41,3,1,7,30,0.5608,62.96
+9,Imax_mmh + D_h + V_VWC0_60,Dragonea,42,2,1,5,34,0.5385,84.21
+9,Imax_mmh + D_h + V_VWC0_60,Salerno G.C.,39,2,1,9,27,0.4167,61.9
+10,E_mm + D_h + NV_VWC0_15 + A3d_mm,Albori,42,3,1,2,36,0.6974,84.46
+10,E_mm + D_h + NV_VWC0_15 + A3d_mm,Cetara,40,3,1,1,35,0.7222,83.57
+10,E_mm + D_h + NV_VWC0_15 + A3d_mm,Cetara S.C.,41,3,1,5,32,0.6149,74.31
+10,E_mm + D_h + NV_VWC0_15 + A3d_mm,Dragonea,42,2,1,2,37,0.6154,83.11
+10,E_mm + D_h + NV_VWC0_15 + A3d_mm,Salerno G.C.,39,2,1,1,35,0.6389,84.29
+10,E_mm + D_h + NV_VWC0_15 + A7d_mm,Albori,42,3,1,2,36,0.6974,83.78
+10,E_mm + D_h + NV_VWC0_15 + A7d_mm,Cetara,40,3,1,1,35,0.7222,83.57
+10,E_mm + D_h + NV_VWC0_15 + A7d_mm,Cetara S.C.,41,3,1,7,30,0.5608,68.75
+10,E_mm + D_h + NV_VWC0_15 + A7d_mm,Dragonea,42,2,1,1,38,0.641,83.11
+10,E_mm + D_h + NV_VWC0_15 + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,84.29
+10,E_mm + D_h + NV_VWC0_15 + A14d_mm,Albori,42,3,1,1,37,0.7237,83.11
+10,E_mm + D_h + NV_VWC0_15 + A14d_mm,Cetara,40,3,1,1,35,0.7222,82.64
+10,E_mm + D_h + NV_VWC0_15 + A14d_mm,Cetara S.C.,41,3,1,3,34,0.6689,76.39
+10,E_mm + D_h + NV_VWC0_15 + A14d_mm,Dragonea,42,2,1,2,37,0.6154,80.2
+10,E_mm + D_h + NV_VWC0_15 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,81.43
+10,E_mm + D_h + NV_VWC0_15 + A30d_mm,Albori,42,3,1,4,34,0.6447,77.03
+10,E_mm + D_h + NV_VWC0_15 + A30d_mm,Cetara,40,3,1,6,30,0.5833,75
+10,E_mm + D_h + NV_VWC0_15 + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,79.17
+10,E_mm + D_h + NV_VWC0_15 + A30d_mm,Dragonea,42,2,1,6,33,0.5128,76.32
+10,E_mm + D_h + NV_VWC0_15 + A30d_mm,Salerno G.C.,39,2,1,4,32,0.5556,76.43
+10,E_mm + D_h + NV_VWC0_30 + A3d_mm,Albori,42,3,1,3,35,0.6711,83.11
+10,E_mm + D_h + NV_VWC0_30 + A3d_mm,Cetara,40,3,1,1,35,0.7222,82.39
+10,E_mm + D_h + NV_VWC0_30 + A3d_mm,Cetara S.C.,41,3,1,5,32,0.6149,73.61
+10,E_mm + D_h + NV_VWC0_30 + A3d_mm,Dragonea,42,2,1,3,36,0.5897,82.05
+10,E_mm + D_h + NV_VWC0_30 + A3d_mm,Salerno G.C.,39,2,1,2,34,0.6111,82.14
+10,E_mm + D_h + NV_VWC0_30 + A7d_mm,Albori,42,3,1,3,35,0.6711,82.43
+10,E_mm + D_h + NV_VWC0_30 + A7d_mm,Cetara,40,3,1,1,35,0.7222,82.39
+10,E_mm + D_h + NV_VWC0_30 + A7d_mm,Cetara S.C.,41,3,1,7,30,0.5608,68.06
+10,E_mm + D_h + NV_VWC0_30 + A7d_mm,Dragonea,42,2,1,1,38,0.641,82.05
+10,E_mm + D_h + NV_VWC0_30 + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,82.14
+10,E_mm + D_h + NV_VWC0_30 + A14d_mm,Albori,42,3,1,2,36,0.6974,82
+10,E_mm + D_h + NV_VWC0_30 + A14d_mm,Cetara,40,3,1,1,35,0.7222,81.34
+10,E_mm + D_h + NV_VWC0_30 + A14d_mm,Cetara S.C.,41,3,1,4,33,0.6419,75.69
+10,E_mm + D_h + NV_VWC0_30 + A14d_mm,Dragonea,42,2,1,3,36,0.5897,78.9
+10,E_mm + D_h + NV_VWC0_30 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,79.29
+10,E_mm + D_h + NV_VWC0_30 + A30d_mm,Albori,42,3,1,4,34,0.6447,75.68
+10,E_mm + D_h + NV_VWC0_30 + A30d_mm,Cetara,40,3,1,7,29,0.5556,73.57
+10,E_mm + D_h + NV_VWC0_30 + A30d_mm,Cetara S.C.,41,3,1,3,34,0.6689,77.78
+10,E_mm + D_h + NV_VWC0_30 + A30d_mm,Dragonea,42,2,1,7,32,0.4872,75
+10,E_mm + D_h + NV_VWC0_30 + A30d_mm,Salerno G.C.,39,2,1,5,31,0.5278,74.29
+10,E_mm + D_h + NV_VWC0_60 + A3d_mm,Albori,42,3,1,6,32,0.5921,75.68
+10,E_mm + D_h + NV_VWC0_60 + A3d_mm,Cetara,40,3,1,7,29,0.5556,75.71
+10,E_mm + D_h + NV_VWC0_60 + A3d_mm,Cetara S.C.,41,3,1,7,30,0.5608,72.22
+10,E_mm + D_h + NV_VWC0_60 + A3d_mm,Dragonea,42,2,1,9,30,0.4359,74.34
+10,E_mm + D_h + NV_VWC0_60 + A3d_mm,Salerno G.C.,39,2,1,3,33,0.5833,75.71
+10,E_mm + D_h + NV_VWC0_60 + A7d_mm,Albori,42,3,1,6,32,0.5921,75
+10,E_mm + D_h + NV_VWC0_60 + A7d_mm,Cetara,40,3,1,6,30,0.5833,75.71
+10,E_mm + D_h + NV_VWC0_60 + A7d_mm,Cetara S.C.,41,3,1,10,27,0.4797,66.89
+10,E_mm + D_h + NV_VWC0_60 + A7d_mm,Dragonea,42,2,1,5,34,0.5385,74.34
+10,E_mm + D_h + NV_VWC0_60 + A7d_mm,Salerno G.C.,39,2,1,5,31,0.5278,75.71
+10,E_mm + D_h + NV_VWC0_60 + A14d_mm,Albori,42,3,1,5,33,0.6184,74.32
+10,E_mm + D_h + NV_VWC0_60 + A14d_mm,Cetara,40,3,1,7,29,0.5556,74.29
+10,E_mm + D_h + NV_VWC0_60 + A14d_mm,Cetara S.C.,41,3,1,5,32,0.6149,74.31
+10,E_mm + D_h + NV_VWC0_60 + A14d_mm,Dragonea,42,2,1,8,31,0.4615,71.05
+10,E_mm + D_h + NV_VWC0_60 + A14d_mm,Salerno G.C.,39,2,1,5,31,0.5278,72.14
+10,E_mm + D_h + NV_VWC0_60 + A30d_mm,Albori,42,3,1,9,29,0.5132,68.24
+10,E_mm + D_h + NV_VWC0_60 + A30d_mm,Cetara,40,3,1,0,36,0.75,88.57
+10,E_mm + D_h + NV_VWC0_60 + A30d_mm,Cetara S.C.,41,3,1,7,30,0.5608,69.44
+10,E_mm + D_h + NV_VWC0_60 + A30d_mm,Dragonea,42,2,1,11,28,0.3846,67.11
+10,E_mm + D_h + NV_VWC0_60 + A30d_mm,Salerno G.C.,39,2,1,11,25,0.3611,67.36
+10,E_mm + D_h + V_VWC0_35 + A3d_mm,Albori,42,3,1,5,33,0.6184,77.03
+10,E_mm + D_h + V_VWC0_35 + A3d_mm,Cetara,40,3,1,6,30,0.5833,76.43
+10,E_mm + D_h + V_VWC0_35 + A3d_mm,Cetara S.C.,41,3,1,5,32,0.6149,77.08
+10,E_mm + D_h + V_VWC0_35 + A3d_mm,Dragonea,42,2,1,8,31,0.4615,75.66
+10,E_mm + D_h + V_VWC0_35 + A3d_mm,Salerno G.C.,39,2,1,4,32,0.5556,76.43
+10,E_mm + D_h + V_VWC0_35 + A7d_mm,Albori,42,3,1,4,34,0.6447,76.35
+10,E_mm + D_h + V_VWC0_35 + A7d_mm,Cetara,40,3,1,4,32,0.6389,76.43
+10,E_mm + D_h + V_VWC0_35 + A7d_mm,Cetara S.C.,41,3,1,6,31,0.5878,71.53
+10,E_mm + D_h + V_VWC0_35 + A7d_mm,Dragonea,42,2,1,5,34,0.5385,75.66
+10,E_mm + D_h + V_VWC0_35 + A7d_mm,Salerno G.C.,39,2,1,4,32,0.5556,76.43
+10,E_mm + D_h + V_VWC0_35 + A14d_mm,Albori,42,3,1,6,32,0.5921,75.68
+10,E_mm + D_h + V_VWC0_35 + A14d_mm,Cetara,40,3,1,6,30,0.5833,75
+10,E_mm + D_h + V_VWC0_35 + A14d_mm,Cetara S.C.,41,3,1,3,34,0.6689,78.47
+10,E_mm + D_h + V_VWC0_35 + A14d_mm,Dragonea,42,2,1,8,31,0.4615,72.37
+10,E_mm + D_h + V_VWC0_35 + A14d_mm,Salerno G.C.,39,2,1,4,32,0.5556,72.86
+10,E_mm + D_h + V_VWC0_35 + A30d_mm,Albori,42,3,1,9,29,0.5132,68.92
+10,E_mm + D_h + V_VWC0_35 + A30d_mm,Cetara,40,2,2,1,35,0.4722,87.86
+10,E_mm + D_h + V_VWC0_35 + A30d_mm,Cetara S.C.,41,3,1,6,31,0.5878,71.53
+10,E_mm + D_h + V_VWC0_35 + A30d_mm,Dragonea,42,2,1,10,29,0.4103,68.42
+10,E_mm + D_h + V_VWC0_35 + A30d_mm,Salerno G.C.,39,2,1,9,27,0.4167,68.06
+10,E_mm + D_h + V_VWC0_60 + A3d_mm,Albori,42,3,1,5,33,0.6184,89.19
+10,E_mm + D_h + V_VWC0_60 + A3d_mm,Cetara,40,3,1,1,35,0.7222,89.29
+10,E_mm + D_h + V_VWC0_60 + A3d_mm,Cetara S.C.,41,3,1,6,31,0.5878,72.22
+10,E_mm + D_h + V_VWC0_60 + A3d_mm,Dragonea,42,2,1,0,39,0.6667,90.13
+10,E_mm + D_h + V_VWC0_60 + A3d_mm,Salerno G.C.,39,2,1,1,35,0.6389,89.29
+10,E_mm + D_h + V_VWC0_60 + A7d_mm,Albori,42,3,1,10,28,0.4868,91.22
+10,E_mm + D_h + V_VWC0_60 + A7d_mm,Cetara,40,3,1,0,36,0.75,90.71
+10,E_mm + D_h + V_VWC0_60 + A7d_mm,Cetara S.C.,41,3,1,6,31,0.5878,70.83
+10,E_mm + D_h + V_VWC0_60 + A7d_mm,Dragonea,42,2,1,0,39,0.6667,94.08
+10,E_mm + D_h + V_VWC0_60 + A7d_mm,Salerno G.C.,39,2,1,10,26,0.3889,67.14
+10,E_mm + D_h + V_VWC0_60 + A14d_mm,Albori,42,3,1,11,27,0.4605,91.22
+10,E_mm + D_h + V_VWC0_60 + A14d_mm,Cetara,40,3,1,0,36,0.75,90
+10,E_mm + D_h + V_VWC0_60 + A14d_mm,Cetara S.C.,41,3,1,8,29,0.5338,68.75
+10,E_mm + D_h + V_VWC0_60 + A14d_mm,Dragonea,42,2,1,4,35,0.5641,90.79
+10,E_mm + D_h + V_VWC0_60 + A14d_mm,Salerno G.C.,39,2,1,12,24,0.3333,90.71
+10,E_mm + D_h + V_VWC0_60 + A30d_mm,Albori,42,3,1,1,37,0.7237,89.86
+10,E_mm + D_h + V_VWC0_60 + A30d_mm,Cetara,40,2,2,0,36,0.5,88.57
+10,E_mm + D_h + V_VWC0_60 + A30d_mm,Cetara S.C.,41,3,1,1,36,0.723,83.33
+10,E_mm + D_h + V_VWC0_60 + A30d_mm,Dragonea,42,2,1,0,39,0.6667,90.79
+10,E_mm + D_h + V_VWC0_60 + A30d_mm,Salerno G.C.,39,2,1,0,36,0.6667,91.43
+11,E_mm + D_h + NV_dVWC_15 + A3d_mm,Albori,42,3,1,3,35,0.6711,80.26
+11,E_mm + D_h + NV_dVWC_15 + A3d_mm,Cetara,40,3,1,5,31,0.6111,80.63
+11,E_mm + D_h + NV_dVWC_15 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,85.81
+11,E_mm + D_h + NV_dVWC_15 + A3d_mm,Dragonea,42,2,1,9,30,0.4359,77.6
+11,E_mm + D_h + NV_dVWC_15 + A3d_mm,Salerno G.C.,39,2,1,4,32,0.5556,80.56
+11,E_mm + D_h + NV_dVWC_15 + A7d_mm,Albori,42,3,1,4,34,0.6447,79.67
+11,E_mm + D_h + NV_dVWC_15 + A7d_mm,Cetara,40,3,1,3,33,0.6667,80.71
+11,E_mm + D_h + NV_dVWC_15 + A7d_mm,Cetara S.C.,41,3,1,3,34,0.6689,83.33
+11,E_mm + D_h + NV_dVWC_15 + A7d_mm,Dragonea,42,2,1,6,33,0.5128,77.6
+11,E_mm + D_h + NV_dVWC_15 + A7d_mm,Salerno G.C.,39,2,1,3,33,0.5833,80.71
+11,E_mm + D_h + NV_dVWC_15 + A14d_mm,Albori,42,3,1,2,36,0.6974,79.05
+11,E_mm + D_h + NV_dVWC_15 + A14d_mm,Cetara,40,3,1,2,34,0.6944,79.29
+11,E_mm + D_h + NV_dVWC_15 + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,83.11
+11,E_mm + D_h + NV_dVWC_15 + A14d_mm,Dragonea,42,2,1,6,33,0.5128,74.34
+11,E_mm + D_h + NV_dVWC_15 + A14d_mm,Salerno G.C.,39,2,1,3,33,0.5833,77.14
+11,E_mm + D_h + NV_dVWC_15 + A30d_mm,Albori,42,3,1,7,31,0.5658,72.3
+11,E_mm + D_h + NV_dVWC_15 + A30d_mm,Cetara,40,3,1,6,30,0.5833,71.43
+11,E_mm + D_h + NV_dVWC_15 + A30d_mm,Cetara S.C.,41,3,1,5,32,0.6149,76.39
+11,E_mm + D_h + NV_dVWC_15 + A30d_mm,Dragonea,42,2,1,8,31,0.4615,70.39
+11,E_mm + D_h + NV_dVWC_15 + A30d_mm,Salerno G.C.,39,2,1,6,30,0.5,72.14
+11,E_mm + D_h + NV_dVWC_30 + A3d_mm,Albori,42,4,0,2,36,0.9474,84.46
+11,E_mm + D_h + NV_dVWC_30 + A3d_mm,Cetara,40,3,1,2,34,0.6944,84.03
+11,E_mm + D_h + NV_dVWC_30 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,86.49
+11,E_mm + D_h + NV_dVWC_30 + A3d_mm,Dragonea,42,2,1,3,36,0.5897,82.89
+11,E_mm + D_h + NV_dVWC_30 + A3d_mm,Salerno G.C.,39,2,1,2,34,0.6111,84.29
+11,E_mm + D_h + NV_dVWC_30 + A7d_mm,Albori,42,3,1,2,36,0.6974,84
+11,E_mm + D_h + NV_dVWC_30 + A7d_mm,Cetara,40,3,1,1,35,0.7222,84.03
+11,E_mm + D_h + NV_dVWC_30 + A7d_mm,Cetara S.C.,41,3,1,2,35,0.6959,84.03
+11,E_mm + D_h + NV_dVWC_30 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,82.89
+11,E_mm + D_h + NV_dVWC_30 + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,84.72
+11,E_mm + D_h + NV_dVWC_30 + A14d_mm,Albori,42,3,1,1,37,0.7237,83.55
+11,E_mm + D_h + NV_dVWC_30 + A14d_mm,Cetara,40,3,1,2,34,0.6944,82.86
+11,E_mm + D_h + NV_dVWC_30 + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,87.16
+11,E_mm + D_h + NV_dVWC_30 + A14d_mm,Dragonea,42,2,1,4,35,0.5641,80.2
+11,E_mm + D_h + NV_dVWC_30 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,81.43
+11,E_mm + D_h + NV_dVWC_30 + A30d_mm,Albori,42,3,1,4,34,0.6447,77.03
+11,E_mm + D_h + NV_dVWC_30 + A30d_mm,Cetara,40,3,1,5,31,0.6111,75
+11,E_mm + D_h + NV_dVWC_30 + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,80.56
+11,E_mm + D_h + NV_dVWC_30 + A30d_mm,Dragonea,42,2,1,4,35,0.5641,76.32
+11,E_mm + D_h + NV_dVWC_30 + A30d_mm,Salerno G.C.,39,2,1,4,32,0.5556,76.43
+11,E_mm + D_h + NV_dVWC_60 + A3d_mm,Albori,42,4,0,2,36,0.9474,85.14
+11,E_mm + D_h + NV_dVWC_60 + A3d_mm,Cetara,40,3,1,2,34,0.6944,84.5
+11,E_mm + D_h + NV_dVWC_60 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,86.49
+11,E_mm + D_h + NV_dVWC_60 + A3d_mm,Dragonea,42,2,1,4,35,0.5641,83.55
+11,E_mm + D_h + NV_dVWC_60 + A3d_mm,Salerno G.C.,39,2,1,2,34,0.6111,85
+11,E_mm + D_h + NV_dVWC_60 + A7d_mm,Albori,42,3,1,2,36,0.6974,84.46
+11,E_mm + D_h + NV_dVWC_60 + A7d_mm,Cetara,40,3,1,1,35,0.7222,84.72
+11,E_mm + D_h + NV_dVWC_60 + A7d_mm,Cetara S.C.,41,3,1,3,34,0.6689,82.64
+11,E_mm + D_h + NV_dVWC_60 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,83.55
+11,E_mm + D_h + NV_dVWC_60 + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,85.42
+11,E_mm + D_h + NV_dVWC_60 + A14d_mm,Albori,42,3,1,1,37,0.7237,84.21
+11,E_mm + D_h + NV_dVWC_60 + A14d_mm,Cetara,40,3,1,2,34,0.6944,83.45
+11,E_mm + D_h + NV_dVWC_60 + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,87.5
+11,E_mm + D_h + NV_dVWC_60 + A14d_mm,Dragonea,42,2,1,4,35,0.5641,80.77
+11,E_mm + D_h + NV_dVWC_60 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,82.14
+11,E_mm + D_h + NV_dVWC_60 + A30d_mm,Albori,42,3,1,3,35,0.6711,77.7
+11,E_mm + D_h + NV_dVWC_60 + A30d_mm,Cetara,40,3,1,6,30,0.5833,75.71
+11,E_mm + D_h + NV_dVWC_60 + A30d_mm,Cetara S.C.,41,3,1,1,36,0.723,81.25
+11,E_mm + D_h + NV_dVWC_60 + A30d_mm,Dragonea,42,2,1,5,34,0.5385,76.97
+11,E_mm + D_h + NV_dVWC_60 + A30d_mm,Salerno G.C.,39,2,1,3,33,0.5833,77.14
+11,E_mm + D_h + V_dVWC_35 + A3d_mm,Albori,42,3,1,3,35,0.6711,83.78
+11,E_mm + D_h + V_dVWC_35 + A3d_mm,Cetara,40,3,1,2,34,0.6944,84.29
+11,E_mm + D_h + V_dVWC_35 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,86.49
+11,E_mm + D_h + V_dVWC_35 + A3d_mm,Dragonea,42,2,1,3,36,0.5897,84.87
+11,E_mm + D_h + V_dVWC_35 + A3d_mm,Salerno G.C.,39,2,1,1,35,0.6389,86.43
+11,E_mm + D_h + V_dVWC_35 + A7d_mm,Albori,42,4,0,1,37,0.9737,85.81
+11,E_mm + D_h + V_dVWC_35 + A7d_mm,Cetara,40,3,1,1,35,0.7222,85
+11,E_mm + D_h + V_dVWC_35 + A7d_mm,Cetara S.C.,41,3,1,3,34,0.6689,82.64
+11,E_mm + D_h + V_dVWC_35 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,84.87
+11,E_mm + D_h + V_dVWC_35 + A7d_mm,Salerno G.C.,39,2,1,0,36,0.6667,86.43
+11,E_mm + D_h + V_dVWC_35 + A14d_mm,Albori,42,3,1,1,37,0.7237,85.33
+11,E_mm + D_h + V_dVWC_35 + A14d_mm,Cetara,40,3,1,2,34,0.6944,84.29
+11,E_mm + D_h + V_dVWC_35 + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,88.89
+11,E_mm + D_h + V_dVWC_35 + A14d_mm,Dragonea,42,2,1,4,35,0.5641,82.05
+11,E_mm + D_h + V_dVWC_35 + A14d_mm,Salerno G.C.,39,2,1,1,35,0.6389,83.57
+11,E_mm + D_h + V_dVWC_35 + A30d_mm,Albori,42,3,1,3,35,0.6711,79.05
+11,E_mm + D_h + V_dVWC_35 + A30d_mm,Cetara,40,3,1,5,31,0.6111,77.14
+11,E_mm + D_h + V_dVWC_35 + A30d_mm,Cetara S.C.,41,3,1,1,36,0.723,82.64
+11,E_mm + D_h + V_dVWC_35 + A30d_mm,Dragonea,42,2,1,4,35,0.5641,78.29
+11,E_mm + D_h + V_dVWC_35 + A30d_mm,Salerno G.C.,39,2,1,3,33,0.5833,78.57
+11,E_mm + D_h + V_dVWC_60 + A3d_mm,Albori,42,3,1,2,36,0.6974,85.81
+11,E_mm + D_h + V_dVWC_60 + A3d_mm,Cetara,40,3,1,2,34,0.6944,86.43
+11,E_mm + D_h + V_dVWC_60 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,87.84
+11,E_mm + D_h + V_dVWC_60 + A3d_mm,Dragonea,42,2,1,1,38,0.641,87.5
+11,E_mm + D_h + V_dVWC_60 + A3d_mm,Salerno G.C.,39,2,1,1,35,0.6389,89.29
+11,E_mm + D_h + V_dVWC_60 + A7d_mm,Albori,42,3,1,0,38,0.75,87.84
+11,E_mm + D_h + V_dVWC_60 + A7d_mm,Cetara,40,3,1,1,35,0.7222,87.14
+11,E_mm + D_h + V_dVWC_60 + A7d_mm,Cetara S.C.,41,3,1,2,35,0.6959,84.03
+11,E_mm + D_h + V_dVWC_60 + A7d_mm,Dragonea,42,2,1,0,39,0.6667,87.5
+11,E_mm + D_h + V_dVWC_60 + A7d_mm,Salerno G.C.,39,2,1,0,36,0.6667,89.29
+11,E_mm + D_h + V_dVWC_60 + A14d_mm,Albori,42,3,1,1,37,0.7237,87.84
+11,E_mm + D_h + V_dVWC_60 + A14d_mm,Cetara,40,3,1,2,34,0.6944,86.43
+11,E_mm + D_h + V_dVWC_60 + A14d_mm,Cetara S.C.,41,4,0,0,37,1,90.97
+11,E_mm + D_h + V_dVWC_60 + A14d_mm,Dragonea,42,2,1,3,36,0.5897,84.62
+11,E_mm + D_h + V_dVWC_60 + A14d_mm,Salerno G.C.,39,2,1,0,36,0.6667,86.11
+11,E_mm + D_h + V_dVWC_60 + A30d_mm,Albori,42,3,1,2,36,0.6974,81.76
+11,E_mm + D_h + V_dVWC_60 + A30d_mm,Cetara,40,3,1,2,34,0.6944,80
+11,E_mm + D_h + V_dVWC_60 + A30d_mm,Cetara S.C.,41,3,1,1,36,0.723,84.72
+11,E_mm + D_h + V_dVWC_60 + A30d_mm,Dragonea,42,2,1,3,36,0.5897,80.92
+11,E_mm + D_h + V_dVWC_60 + A30d_mm,Salerno G.C.,39,2,1,2,34,0.6111,81.43
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Albori,42,3,1,2,36,0.6974,80.54
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Cetara,40,3,1,3,33,0.6667,80.56
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Cetara S.C.,41,3,1,3,34,0.6689,78.89
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Dragonea,42,2,1,6,33,0.5128,78.42
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Salerno G.C.,39,2,1,2,34,0.6111,80.57
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Albori,42,3,1,2,36,0.6974,80
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Cetara,40,3,1,2,34,0.6944,80.57
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Cetara S.C.,41,3,1,4,33,0.6419,74.44
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,78.42
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Salerno G.C.,39,2,1,2,34,0.6111,80.57
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Albori,42,3,1,2,36,0.6974,79.46
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Cetara,40,3,1,2,34,0.6944,79.43
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Cetara S.C.,41,3,1,2,35,0.6959,80.56
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Dragonea,42,2,1,6,33,0.5128,75.79
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,77.71
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Albori,42,3,1,5,33,0.6184,74.05
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Cetara,40,3,1,6,30,0.5833,73.14
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,76.67
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Dragonea,42,2,1,6,33,0.5128,72.63
+12,E_mm + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Salerno G.C.,39,2,1,4,32,0.5556,73.71
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Albori,42,3,1,2,36,0.6974,83.2
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Cetara,40,3,1,1,35,0.7222,82.25
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Cetara S.C.,41,3,1,4,33,0.6419,78.89
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Dragonea,42,2,1,1,38,0.641,82.08
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Salerno G.C.,39,2,1,1,35,0.6389,82.29
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Albori,42,3,1,2,36,0.6974,82.67
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Cetara,40,3,1,1,35,0.7222,82.25
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Cetara S.C.,41,3,1,5,32,0.6149,74.44
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Dragonea,42,2,1,1,38,0.641,82.08
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,82.29
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Albori,42,3,1,2,36,0.6974,82.16
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Cetara,40,3,1,1,35,0.7222,81.14
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,80.56
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Dragonea,42,2,1,3,36,0.5897,79.47
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Salerno G.C.,39,2,1,1,35,0.6389,79.43
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Albori,42,3,1,4,34,0.6447,76.76
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Cetara,40,3,1,6,30,0.5833,74.86
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,78.89
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Dragonea,42,2,1,4,35,0.5641,76.32
+12,E_mm + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Salerno G.C.,39,2,1,3,33,0.5833,75.43
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Albori,42,3,1,6,32,0.5921,77.3
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Cetara,40,3,1,5,31,0.6111,77.14
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Cetara S.C.,41,3,1,5,32,0.6149,76.67
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Dragonea,42,2,1,6,33,0.5128,76.32
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Salerno G.C.,39,2,1,4,32,0.5556,77.14
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Albori,42,3,1,5,33,0.6184,76.76
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Cetara,40,3,1,4,32,0.6389,77.14
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Cetara S.C.,41,3,1,8,29,0.5338,72.43
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Dragonea,42,2,1,3,36,0.5897,76.32
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Salerno G.C.,39,2,1,4,32,0.5556,77.14
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Albori,42,3,1,5,33,0.6184,76.22
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Cetara,40,3,1,5,31,0.6111,76
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Cetara S.C.,41,3,1,3,34,0.6689,78.33
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Dragonea,42,2,1,7,32,0.4872,73.68
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Salerno G.C.,39,2,1,3,33,0.5833,74.44
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Albori,42,3,1,3,35,0.6711,88.11
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Cetara,40,3,1,3,33,0.6667,86.86
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Cetara S.C.,41,3,1,7,30,0.5608,72.97
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Dragonea,42,2,1,11,28,0.3846,70.65
+12,E_mm + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Salerno G.C.,39,2,1,9,27,0.4167,70.86
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Albori,42,3,1,5,33,0.6184,79.46
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Cetara,40,3,1,4,32,0.6389,78.86
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Cetara S.C.,41,3,1,3,34,0.6689,80.56
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Dragonea,42,2,1,5,34,0.5385,78.42
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Salerno G.C.,39,2,1,4,32,0.5556,78.86
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Albori,42,3,1,3,35,0.6711,78.92
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Cetara,40,3,1,3,33,0.6667,78.86
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Cetara S.C.,41,3,1,4,33,0.6419,76.11
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Dragonea,42,2,1,3,36,0.5897,78.42
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Salerno G.C.,39,2,1,3,33,0.5833,78.86
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Albori,42,3,1,5,33,0.6184,78.38
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Cetara,40,3,1,3,33,0.6667,77.71
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,81.11
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Dragonea,42,2,1,6,33,0.5128,75.79
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Salerno G.C.,39,2,1,3,33,0.5833,76
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Albori,42,3,1,7,31,0.5658,73.16
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Cetara,40,3,1,8,28,0.5278,71.67
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Cetara S.C.,41,3,1,3,34,0.6689,75.68
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Dragonea,42,2,1,8,31,0.4615,72.82
+12,E_mm + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Salerno G.C.,39,2,1,5,31,0.5278,72.57
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Albori,42,3,1,7,31,0.5658,73.51
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Cetara,40,3,1,8,28,0.5278,73.14
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Cetara S.C.,41,3,1,4,33,0.6419,77.78
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Dragonea,42,2,1,8,31,0.4615,72.63
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Salerno G.C.,39,2,1,7,29,0.4722,73.71
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Albori,42,3,1,6,32,0.5921,72.97
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Cetara,40,3,1,6,30,0.5833,73.14
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Cetara S.C.,41,3,1,5,32,0.6149,76.67
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Dragonea,42,2,1,8,31,0.4615,72.63
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Salerno G.C.,39,2,1,5,31,0.5278,73.71
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Albori,42,3,1,7,31,0.5658,72.43
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Cetara,40,3,1,7,29,0.5556,72
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Cetara S.C.,41,3,1,5,32,0.6149,75
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Dragonea,42,2,1,8,31,0.4615,70
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Salerno G.C.,39,2,1,6,30,0.5,71.11
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Albori,42,3,1,10,28,0.4868,88.65
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Cetara,40,3,1,6,30,0.5833,87.43
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Cetara S.C.,41,3,1,9,28,0.5068,69.73
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Dragonea,42,2,1,11,28,0.3846,67.18
+12,E_mm + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Salerno G.C.,39,2,1,8,28,0.4444,67.43
+13,Imax_mmh + D_h + NV_dVWC_15 + A3d_mm,Albori,42,3,1,5,33,0.6184,77.03
+13,Imax_mmh + D_h + NV_dVWC_15 + A3d_mm,Cetara,40,3,1,3,33,0.6667,80.63
+13,Imax_mmh + D_h + NV_dVWC_15 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,85.14
+13,Imax_mmh + D_h + NV_dVWC_15 + A3d_mm,Dragonea,42,2,1,4,35,0.5641,76.97
+13,Imax_mmh + D_h + NV_dVWC_15 + A3d_mm,Salerno G.C.,39,2,1,4,32,0.5556,77.86
+13,Imax_mmh + D_h + NV_dVWC_15 + A7d_mm,Albori,42,3,1,4,34,0.6447,78.38
+13,Imax_mmh + D_h + NV_dVWC_15 + A7d_mm,Cetara,40,3,1,1,35,0.7222,80.71
+13,Imax_mmh + D_h + NV_dVWC_15 + A7d_mm,Cetara S.C.,41,3,1,3,34,0.6689,79.86
+13,Imax_mmh + D_h + NV_dVWC_15 + A7d_mm,Dragonea,42,2,1,3,36,0.5897,76.97
+13,Imax_mmh + D_h + NV_dVWC_15 + A7d_mm,Salerno G.C.,39,2,1,3,33,0.5833,78.57
+13,Imax_mmh + D_h + NV_dVWC_15 + A14d_mm,Albori,42,3,1,2,36,0.6974,75.68
+13,Imax_mmh + D_h + NV_dVWC_15 + A14d_mm,Cetara,40,3,1,2,34,0.6944,78.57
+13,Imax_mmh + D_h + NV_dVWC_15 + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,82.64
+13,Imax_mmh + D_h + NV_dVWC_15 + A14d_mm,Dragonea,42,2,1,5,34,0.5385,73.68
+13,Imax_mmh + D_h + NV_dVWC_15 + A14d_mm,Salerno G.C.,39,2,1,3,33,0.5833,75.71
+13,Imax_mmh + D_h + NV_dVWC_15 + A30d_mm,Albori,42,3,1,3,35,0.6711,72.97
+13,Imax_mmh + D_h + NV_dVWC_15 + A30d_mm,Cetara,40,3,1,4,32,0.6389,71.43
+13,Imax_mmh + D_h + NV_dVWC_15 + A30d_mm,Cetara S.C.,41,3,1,3,34,0.6689,75.69
+13,Imax_mmh + D_h + NV_dVWC_15 + A30d_mm,Dragonea,42,2,1,5,34,0.5385,69.74
+13,Imax_mmh + D_h + NV_dVWC_15 + A30d_mm,Salerno G.C.,39,2,1,4,32,0.5556,72.14
+13,Imax_mmh + D_h + NV_dVWC_30 + A3d_mm,Albori,42,3,1,3,35,0.6711,80.33
+13,Imax_mmh + D_h + NV_dVWC_30 + A3d_mm,Cetara,40,3,1,3,33,0.6667,82.64
+13,Imax_mmh + D_h + NV_dVWC_30 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,85.81
+13,Imax_mmh + D_h + NV_dVWC_30 + A3d_mm,Dragonea,42,2,1,3,36,0.5897,82.79
+13,Imax_mmh + D_h + NV_dVWC_30 + A3d_mm,Salerno G.C.,39,2,1,3,33,0.5833,80.71
+13,Imax_mmh + D_h + NV_dVWC_30 + A7d_mm,Albori,42,3,1,2,36,0.6974,81.58
+13,Imax_mmh + D_h + NV_dVWC_30 + A7d_mm,Cetara,40,3,1,1,35,0.7222,83.33
+13,Imax_mmh + D_h + NV_dVWC_30 + A7d_mm,Cetara S.C.,41,3,1,3,34,0.6689,80.56
+13,Imax_mmh + D_h + NV_dVWC_30 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,82.79
+13,Imax_mmh + D_h + NV_dVWC_30 + A7d_mm,Salerno G.C.,39,2,1,3,33,0.5833,81.43
+13,Imax_mmh + D_h + NV_dVWC_30 + A14d_mm,Albori,42,3,1,2,36,0.6974,79.05
+13,Imax_mmh + D_h + NV_dVWC_30 + A14d_mm,Cetara,40,3,1,2,34,0.6944,80.71
+13,Imax_mmh + D_h + NV_dVWC_30 + A14d_mm,Cetara S.C.,41,3,1,0,37,0.75,86.49
+13,Imax_mmh + D_h + NV_dVWC_30 + A14d_mm,Dragonea,42,2,1,3,36,0.5897,79.61
+13,Imax_mmh + D_h + NV_dVWC_30 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,78.57
+13,Imax_mmh + D_h + NV_dVWC_30 + A30d_mm,Albori,42,3,1,3,35,0.6711,77.7
+13,Imax_mmh + D_h + NV_dVWC_30 + A30d_mm,Cetara,40,3,1,3,33,0.6667,75
+13,Imax_mmh + D_h + NV_dVWC_30 + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,79.86
+13,Imax_mmh + D_h + NV_dVWC_30 + A30d_mm,Dragonea,42,2,1,3,36,0.5897,75.66
+13,Imax_mmh + D_h + NV_dVWC_30 + A30d_mm,Salerno G.C.,39,2,1,4,32,0.5556,76.43
+13,Imax_mmh + D_h + NV_dVWC_60 + A3d_mm,Albori,42,3,1,3,35,0.6711,81
+13,Imax_mmh + D_h + NV_dVWC_60 + A3d_mm,Cetara,40,3,1,2,34,0.6944,83.33
+13,Imax_mmh + D_h + NV_dVWC_60 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,84.46
+13,Imax_mmh + D_h + NV_dVWC_60 + A3d_mm,Dragonea,42,2,1,3,36,0.5897,83.33
+13,Imax_mmh + D_h + NV_dVWC_60 + A3d_mm,Salerno G.C.,39,2,1,3,33,0.5833,81.43
+13,Imax_mmh + D_h + NV_dVWC_60 + A7d_mm,Albori,42,3,1,2,36,0.6974,82.24
+13,Imax_mmh + D_h + NV_dVWC_60 + A7d_mm,Cetara,40,3,1,1,35,0.7222,83.8
+13,Imax_mmh + D_h + NV_dVWC_60 + A7d_mm,Cetara S.C.,41,3,1,3,34,0.6689,79.17
+13,Imax_mmh + D_h + NV_dVWC_60 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,83.33
+13,Imax_mmh + D_h + NV_dVWC_60 + A7d_mm,Salerno G.C.,39,2,1,2,34,0.6111,82.14
+13,Imax_mmh + D_h + NV_dVWC_60 + A14d_mm,Albori,42,3,1,3,35,0.6711,79.73
+13,Imax_mmh + D_h + NV_dVWC_60 + A14d_mm,Cetara,40,3,1,2,34,0.6944,81.34
+13,Imax_mmh + D_h + NV_dVWC_60 + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,86.49
+13,Imax_mmh + D_h + NV_dVWC_60 + A14d_mm,Dragonea,42,2,1,3,36,0.5897,80.26
+13,Imax_mmh + D_h + NV_dVWC_60 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,79.29
+13,Imax_mmh + D_h + NV_dVWC_60 + A30d_mm,Albori,42,3,1,2,36,0.6974,78.38
+13,Imax_mmh + D_h + NV_dVWC_60 + A30d_mm,Cetara,40,3,1,3,33,0.6667,75.71
+13,Imax_mmh + D_h + NV_dVWC_60 + A30d_mm,Cetara S.C.,41,3,1,1,36,0.723,80.56
+13,Imax_mmh + D_h + NV_dVWC_60 + A30d_mm,Dragonea,42,2,1,3,36,0.5897,76.32
+13,Imax_mmh + D_h + NV_dVWC_60 + A30d_mm,Salerno G.C.,39,2,1,3,33,0.5833,77.14
+13,Imax_mmh + D_h + V_dVWC_35 + A3d_mm,Albori,42,3,1,3,35,0.6711,79.05
+13,Imax_mmh + D_h + V_dVWC_35 + A3d_mm,Cetara,40,3,1,2,34,0.6944,82.04
+13,Imax_mmh + D_h + V_dVWC_35 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,84.46
+13,Imax_mmh + D_h + V_dVWC_35 + A3d_mm,Dragonea,42,2,1,3,36,0.5897,82.79
+13,Imax_mmh + D_h + V_dVWC_35 + A3d_mm,Salerno G.C.,39,2,1,3,33,0.5833,79.29
+13,Imax_mmh + D_h + V_dVWC_35 + A7d_mm,Albori,42,3,1,2,36,0.6974,80.41
+13,Imax_mmh + D_h + V_dVWC_35 + A7d_mm,Cetara,40,3,1,2,34,0.6944,82.64
+13,Imax_mmh + D_h + V_dVWC_35 + A7d_mm,Cetara S.C.,41,3,1,3,34,0.6689,79.17
+13,Imax_mmh + D_h + V_dVWC_35 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,83.76
+13,Imax_mmh + D_h + V_dVWC_35 + A7d_mm,Salerno G.C.,39,2,1,3,33,0.5833,80
+13,Imax_mmh + D_h + V_dVWC_35 + A14d_mm,Albori,42,3,1,3,35,0.6711,77.7
+13,Imax_mmh + D_h + V_dVWC_35 + A14d_mm,Cetara,40,3,1,2,34,0.6944,79.29
+13,Imax_mmh + D_h + V_dVWC_35 + A14d_mm,Cetara S.C.,41,3,1,0,37,0.75,86.49
+13,Imax_mmh + D_h + V_dVWC_35 + A14d_mm,Dragonea,42,2,1,3,36,0.5897,80.92
+13,Imax_mmh + D_h + V_dVWC_35 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,77.14
+13,Imax_mmh + D_h + V_dVWC_35 + A30d_mm,Albori,42,3,1,3,35,0.6711,77.7
+13,Imax_mmh + D_h + V_dVWC_35 + A30d_mm,Cetara,40,3,1,3,33,0.6667,77.14
+13,Imax_mmh + D_h + V_dVWC_35 + A30d_mm,Cetara S.C.,41,3,1,1,36,0.723,81.94
+13,Imax_mmh + D_h + V_dVWC_35 + A30d_mm,Dragonea,42,2,1,3,36,0.5897,77.63
+13,Imax_mmh + D_h + V_dVWC_35 + A30d_mm,Salerno G.C.,39,2,1,2,34,0.6111,77.86
+13,Imax_mmh + D_h + V_dVWC_60 + A3d_mm,Albori,42,3,1,2,36,0.6974,81.08
+13,Imax_mmh + D_h + V_dVWC_60 + A3d_mm,Cetara,40,3,1,2,34,0.6944,84.03
+13,Imax_mmh + D_h + V_dVWC_60 + A3d_mm,Cetara S.C.,41,3,1,1,36,0.723,85.81
+13,Imax_mmh + D_h + V_dVWC_60 + A3d_mm,Dragonea,42,2,1,1,38,0.641,85.71
+13,Imax_mmh + D_h + V_dVWC_60 + A3d_mm,Salerno G.C.,39,2,1,2,34,0.6111,82.14
+13,Imax_mmh + D_h + V_dVWC_60 + A7d_mm,Albori,42,3,1,1,37,0.7237,82.43
+13,Imax_mmh + D_h + V_dVWC_60 + A7d_mm,Cetara,40,3,1,1,35,0.7222,84.5
+13,Imax_mmh + D_h + V_dVWC_60 + A7d_mm,Cetara S.C.,41,3,1,2,35,0.6959,80.56
+13,Imax_mmh + D_h + V_dVWC_60 + A7d_mm,Dragonea,42,3,0,0,39,1,86.84
+13,Imax_mmh + D_h + V_dVWC_60 + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,82.86
+13,Imax_mmh + D_h + V_dVWC_60 + A14d_mm,Albori,42,3,1,2,36,0.6974,79.73
+13,Imax_mmh + D_h + V_dVWC_60 + A14d_mm,Cetara,40,3,1,2,34,0.6944,82.14
+13,Imax_mmh + D_h + V_dVWC_60 + A14d_mm,Cetara S.C.,41,3,1,0,37,0.75,87.84
+13,Imax_mmh + D_h + V_dVWC_60 + A14d_mm,Dragonea,42,3,0,2,37,0.9487,83.97
+13,Imax_mmh + D_h + V_dVWC_60 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,80
+13,Imax_mmh + D_h + V_dVWC_60 + A30d_mm,Albori,42,3,1,2,36,0.6974,79.73
+13,Imax_mmh + D_h + V_dVWC_60 + A30d_mm,Cetara,40,3,1,2,34,0.6944,80
+13,Imax_mmh + D_h + V_dVWC_60 + A30d_mm,Cetara S.C.,41,3,1,1,36,0.723,84.03
+13,Imax_mmh + D_h + V_dVWC_60 + A30d_mm,Dragonea,42,2,1,2,37,0.6154,80.26
+13,Imax_mmh + D_h + V_dVWC_60 + A30d_mm,Salerno G.C.,39,2,1,2,34,0.6111,80.71
+14,Imax_mmh + D_h + NV_VWC0_15 + A3d_mm,Albori,42,3,1,1,37,0.7237,83
+14,Imax_mmh + D_h + NV_VWC0_15 + A3d_mm,Cetara,40,3,1,1,35,0.7222,83.57
+14,Imax_mmh + D_h + NV_VWC0_15 + A3d_mm,Cetara S.C.,41,3,1,4,33,0.6419,70.83
+14,Imax_mmh + D_h + NV_VWC0_15 + A3d_mm,Dragonea,42,2,1,1,38,0.641,82.89
+14,Imax_mmh + D_h + NV_VWC0_15 + A3d_mm,Salerno G.C.,39,2,1,1,35,0.6389,82.86
+14,Imax_mmh + D_h + NV_VWC0_15 + A7d_mm,Albori,42,3,1,1,37,0.7237,84.21
+14,Imax_mmh + D_h + NV_VWC0_15 + A7d_mm,Cetara,40,3,1,1,35,0.7222,83.57
+14,Imax_mmh + D_h + NV_VWC0_15 + A7d_mm,Cetara S.C.,41,3,1,7,30,0.5608,65.54
+14,Imax_mmh + D_h + NV_VWC0_15 + A7d_mm,Dragonea,42,2,1,1,38,0.641,82.89
+14,Imax_mmh + D_h + NV_VWC0_15 + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,83.57
+14,Imax_mmh + D_h + NV_VWC0_15 + A14d_mm,Albori,42,3,1,1,37,0.7237,81.76
+14,Imax_mmh + D_h + NV_VWC0_15 + A14d_mm,Cetara,40,4,0,1,35,0.9722,82.14
+14,Imax_mmh + D_h + NV_VWC0_15 + A14d_mm,Cetara S.C.,41,3,1,4,33,0.6419,72.92
+14,Imax_mmh + D_h + NV_VWC0_15 + A14d_mm,Dragonea,42,2,1,1,38,0.641,79.61
+14,Imax_mmh + D_h + NV_VWC0_15 + A14d_mm,Salerno G.C.,39,2,1,1,35,0.6389,80.71
+14,Imax_mmh + D_h + NV_VWC0_15 + A30d_mm,Albori,42,3,1,3,35,0.6711,77.7
+14,Imax_mmh + D_h + NV_VWC0_15 + A30d_mm,Cetara,40,3,1,3,33,0.6667,75
+14,Imax_mmh + D_h + NV_VWC0_15 + A30d_mm,Cetara S.C.,41,4,0,2,35,0.9459,78.38
+14,Imax_mmh + D_h + NV_VWC0_15 + A30d_mm,Dragonea,42,2,1,2,37,0.6154,75.66
+14,Imax_mmh + D_h + NV_VWC0_15 + A30d_mm,Salerno G.C.,39,2,1,3,33,0.5833,76.43
+14,Imax_mmh + D_h + NV_VWC0_30 + A3d_mm,Albori,42,3,1,1,37,0.7237,82.43
+14,Imax_mmh + D_h + NV_VWC0_30 + A3d_mm,Cetara,40,3,1,1,35,0.7222,82.39
+14,Imax_mmh + D_h + NV_VWC0_30 + A3d_mm,Cetara S.C.,41,3,1,5,32,0.6149,70.14
+14,Imax_mmh + D_h + NV_VWC0_30 + A3d_mm,Dragonea,42,2,1,1,38,0.641,81.58
+14,Imax_mmh + D_h + NV_VWC0_30 + A3d_mm,Salerno G.C.,39,2,1,1,35,0.6389,82.14
+14,Imax_mmh + D_h + NV_VWC0_30 + A7d_mm,Albori,42,4,0,1,37,0.9737,83.11
+14,Imax_mmh + D_h + NV_VWC0_30 + A7d_mm,Cetara,40,3,1,1,35,0.7222,82.39
+14,Imax_mmh + D_h + NV_VWC0_30 + A7d_mm,Cetara S.C.,41,3,1,7,30,0.5608,64.86
+14,Imax_mmh + D_h + NV_VWC0_30 + A7d_mm,Dragonea,42,2,1,1,38,0.641,81.58
+14,Imax_mmh + D_h + NV_VWC0_30 + A7d_mm,Salerno G.C.,39,3,0,1,35,0.9722,82.14
+14,Imax_mmh + D_h + NV_VWC0_30 + A14d_mm,Albori,42,3,1,2,36,0.6974,81.08
+14,Imax_mmh + D_h + NV_VWC0_30 + A14d_mm,Cetara,40,3,1,1,35,0.7222,81.34
+14,Imax_mmh + D_h + NV_VWC0_30 + A14d_mm,Cetara S.C.,41,3,1,4,33,0.6419,72.22
+14,Imax_mmh + D_h + NV_VWC0_30 + A14d_mm,Dragonea,42,2,1,1,38,0.641,78.29
+14,Imax_mmh + D_h + NV_VWC0_30 + A14d_mm,Salerno G.C.,39,2,1,1,35,0.6389,79.29
+14,Imax_mmh + D_h + NV_VWC0_30 + A30d_mm,Albori,42,3,1,3,35,0.6711,76.35
+14,Imax_mmh + D_h + NV_VWC0_30 + A30d_mm,Cetara,40,3,1,5,31,0.6111,73.57
+14,Imax_mmh + D_h + NV_VWC0_30 + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,77.08
+14,Imax_mmh + D_h + NV_VWC0_30 + A30d_mm,Dragonea,42,2,1,3,36,0.5897,74.34
+14,Imax_mmh + D_h + NV_VWC0_30 + A30d_mm,Salerno G.C.,39,2,1,4,32,0.5556,74.29
+14,Imax_mmh + D_h + NV_VWC0_60 + A3d_mm,Albori,42,3,1,3,35,0.6711,76.35
+14,Imax_mmh + D_h + NV_VWC0_60 + A3d_mm,Cetara,40,3,1,3,33,0.6667,75.71
+14,Imax_mmh + D_h + NV_VWC0_60 + A3d_mm,Cetara S.C.,41,3,1,5,32,0.6149,68.75
+14,Imax_mmh + D_h + NV_VWC0_60 + A3d_mm,Dragonea,42,2,1,4,35,0.5641,73.68
+14,Imax_mmh + D_h + NV_VWC0_60 + A3d_mm,Salerno G.C.,39,2,1,2,34,0.6111,75.71
+14,Imax_mmh + D_h + NV_VWC0_60 + A7d_mm,Albori,42,3,1,2,36,0.6974,75.68
+14,Imax_mmh + D_h + NV_VWC0_60 + A7d_mm,Cetara,40,3,1,4,32,0.6389,75.71
+14,Imax_mmh + D_h + NV_VWC0_60 + A7d_mm,Cetara S.C.,41,3,1,9,28,0.5068,63.89
+14,Imax_mmh + D_h + NV_VWC0_60 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,73.68
+14,Imax_mmh + D_h + NV_VWC0_60 + A7d_mm,Salerno G.C.,39,2,1,2,34,0.6111,75.71
+14,Imax_mmh + D_h + NV_VWC0_60 + A14d_mm,Albori,42,3,1,2,36,0.6974,75
+14,Imax_mmh + D_h + NV_VWC0_60 + A14d_mm,Cetara,40,3,1,3,33,0.6667,74.29
+14,Imax_mmh + D_h + NV_VWC0_60 + A14d_mm,Cetara S.C.,41,3,1,5,32,0.6149,70.83
+14,Imax_mmh + D_h + NV_VWC0_60 + A14d_mm,Dragonea,42,2,1,4,35,0.5641,70.39
+14,Imax_mmh + D_h + NV_VWC0_60 + A14d_mm,Salerno G.C.,39,2,1,3,33,0.5833,72.14
+14,Imax_mmh + D_h + NV_VWC0_60 + A30d_mm,Albori,42,3,1,7,31,0.5658,68.24
+14,Imax_mmh + D_h + NV_VWC0_60 + A30d_mm,Cetara,40,3,1,7,29,0.5556,66.67
+14,Imax_mmh + D_h + NV_VWC0_60 + A30d_mm,Cetara S.C.,41,3,1,5,32,0.6149,68.75
+14,Imax_mmh + D_h + NV_VWC0_60 + A30d_mm,Dragonea,42,2,1,6,33,0.5128,66.45
+14,Imax_mmh + D_h + NV_VWC0_60 + A30d_mm,Salerno G.C.,39,2,1,8,28,0.4444,67.36
+14,Imax_mmh + D_h + V_VWC0_35 + A3d_mm,Albori,42,3,1,2,36,0.6974,77.7
+14,Imax_mmh + D_h + V_VWC0_35 + A3d_mm,Cetara,40,3,1,3,33,0.6667,76.43
+14,Imax_mmh + D_h + V_VWC0_35 + A3d_mm,Cetara S.C.,41,3,1,4,33,0.6419,73.61
+14,Imax_mmh + D_h + V_VWC0_35 + A3d_mm,Dragonea,42,2,1,4,35,0.5641,75
+14,Imax_mmh + D_h + V_VWC0_35 + A3d_mm,Salerno G.C.,39,2,1,3,33,0.5833,76.43
+14,Imax_mmh + D_h + V_VWC0_35 + A7d_mm,Albori,42,3,1,2,36,0.6974,77.03
+14,Imax_mmh + D_h + V_VWC0_35 + A7d_mm,Cetara,40,3,1,1,35,0.7222,76.43
+14,Imax_mmh + D_h + V_VWC0_35 + A7d_mm,Cetara S.C.,41,3,1,5,32,0.6149,68.06
+14,Imax_mmh + D_h + V_VWC0_35 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,75
+14,Imax_mmh + D_h + V_VWC0_35 + A7d_mm,Salerno G.C.,39,2,1,2,34,0.6111,76.43
+14,Imax_mmh + D_h + V_VWC0_35 + A14d_mm,Albori,42,3,1,2,36,0.6974,76.35
+14,Imax_mmh + D_h + V_VWC0_35 + A14d_mm,Cetara,40,3,1,2,34,0.6944,75
+14,Imax_mmh + D_h + V_VWC0_35 + A14d_mm,Cetara S.C.,41,3,1,3,34,0.6689,75.69
+14,Imax_mmh + D_h + V_VWC0_35 + A14d_mm,Dragonea,42,2,1,4,35,0.5641,71.71
+14,Imax_mmh + D_h + V_VWC0_35 + A14d_mm,Salerno G.C.,39,2,1,3,33,0.5833,72.86
+14,Imax_mmh + D_h + V_VWC0_35 + A30d_mm,Albori,42,3,1,5,33,0.6184,69.59
+14,Imax_mmh + D_h + V_VWC0_35 + A30d_mm,Cetara,40,3,1,7,29,0.5556,67.36
+14,Imax_mmh + D_h + V_VWC0_35 + A30d_mm,Cetara S.C.,41,3,1,4,33,0.6419,70.83
+14,Imax_mmh + D_h + V_VWC0_35 + A30d_mm,Dragonea,42,2,1,7,32,0.4872,67.76
+14,Imax_mmh + D_h + V_VWC0_35 + A30d_mm,Salerno G.C.,39,2,1,7,29,0.4722,68.06
+14,Imax_mmh + D_h + V_VWC0_60 + A3d_mm,Albori,42,3,1,8,30,0.5395,67.57
+14,Imax_mmh + D_h + V_VWC0_60 + A3d_mm,Cetara,40,3,1,9,27,0.5,66.43
+14,Imax_mmh + D_h + V_VWC0_60 + A3d_mm,Cetara S.C.,41,3,1,5,32,0.6149,71.53
+14,Imax_mmh + D_h + V_VWC0_60 + A3d_mm,Dragonea,42,2,1,9,30,0.4359,65.13
+14,Imax_mmh + D_h + V_VWC0_60 + A3d_mm,Salerno G.C.,39,2,1,9,27,0.4167,67.14
+14,Imax_mmh + D_h + V_VWC0_60 + A7d_mm,Albori,42,3,1,8,30,0.5395,66.89
+14,Imax_mmh + D_h + V_VWC0_60 + A7d_mm,Cetara,40,3,1,8,28,0.5278,66.43
+14,Imax_mmh + D_h + V_VWC0_60 + A7d_mm,Cetara S.C.,41,3,1,5,32,0.6149,67.36
+14,Imax_mmh + D_h + V_VWC0_60 + A7d_mm,Dragonea,42,2,1,8,31,0.4615,65.13
+14,Imax_mmh + D_h + V_VWC0_60 + A7d_mm,Salerno G.C.,39,2,1,9,27,0.4167,67.14
+14,Imax_mmh + D_h + V_VWC0_60 + A14d_mm,Albori,42,3,1,8,30,0.5395,66.22
+14,Imax_mmh + D_h + V_VWC0_60 + A14d_mm,Cetara,40,3,1,6,30,0.5833,65.71
+14,Imax_mmh + D_h + V_VWC0_60 + A14d_mm,Cetara S.C.,41,3,1,5,32,0.6149,68.06
+14,Imax_mmh + D_h + V_VWC0_60 + A14d_mm,Dragonea,42,2,1,12,27,0.359,62.34
+14,Imax_mmh + D_h + V_VWC0_60 + A14d_mm,Salerno G.C.,39,2,1,8,28,0.4444,63.89
+14,Imax_mmh + D_h + V_VWC0_60 + A30d_mm,Albori,42,3,1,11,27,0.4605,59.87
+14,Imax_mmh + D_h + V_VWC0_60 + A30d_mm,Cetara,40,2,2,0,36,0.5,85
+14,Imax_mmh + D_h + V_VWC0_60 + A30d_mm,Cetara S.C.,41,3,1,10,27,0.4797,61.49
+14,Imax_mmh + D_h + V_VWC0_60 + A30d_mm,Dragonea,42,2,1,10,29,0.4103,84.87
+14,Imax_mmh + D_h + V_VWC0_60 + A30d_mm,Salerno G.C.,39,2,1,10,26,0.3889,59.29
+15,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15,Albori,42,3,1,2,36,0.6974,76.35
+15,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15,Cetara,40,4,0,3,33,0.9167,79.29
+15,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15,Cetara S.C.,41,3,1,2,35,0.6959,81.08
+15,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15,Dragonea,42,2,1,6,33,0.5128,72.37
+15,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15,Salerno G.C.,39,2,1,4,32,0.5556,75.71
+15,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30,Albori,42,3,1,2,36,0.6974,79.05
+15,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30,Cetara,40,3,1,1,35,0.7222,81.25
+15,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30,Cetara S.C.,41,3,1,2,35,0.6959,81.25
+15,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30,Dragonea,42,2,1,3,36,0.5897,76.97
+15,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30,Salerno G.C.,39,2,1,4,32,0.5556,77.86
+15,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60,Albori,42,3,1,4,34,0.6447,73.65
+15,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60,Cetara,40,3,1,4,32,0.6389,75.71
+15,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60,Cetara S.C.,41,3,1,4,33,0.6419,76.39
+15,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60,Dragonea,42,2,1,7,32,0.4872,69.74
+15,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60,Salerno G.C.,39,2,1,3,33,0.5833,75.71
+15,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35,Albori,42,3,1,3,35,0.6711,76.35
+15,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35,Cetara,40,3,1,3,33,0.6667,77.86
+15,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35,Cetara S.C.,41,3,1,3,34,0.6689,79.86
+15,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35,Dragonea,42,2,1,7,32,0.4872,72.37
+15,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35,Salerno G.C.,39,2,1,3,33,0.5833,77.86
+15,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60,Albori,42,3,1,6,32,0.5921,68.92
+15,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60,Cetara,40,3,1,7,29,0.5556,70.71
+15,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60,Cetara S.C.,41,3,1,5,32,0.6149,72.22
+15,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60,Dragonea,42,2,1,7,32,0.4872,65.13
+15,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60,Salerno G.C.,39,2,1,5,31,0.5278,71.43
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Albori,42,3,1,1,37,0.7237,80
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Cetara,40,3,1,1,35,0.7222,80.56
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Cetara S.C.,41,3,1,3,34,0.6689,76.11
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Dragonea,42,2,1,3,36,0.5897,77.89
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A3d_mm,Salerno G.C.,39,2,1,1,35,0.6389,80
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Albori,42,3,1,1,37,0.7237,80.54
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Cetara,40,3,1,1,35,0.7222,80.57
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Cetara S.C.,41,3,1,5,32,0.6149,71.89
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,77.89
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,80
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Albori,42,3,1,1,37,0.7237,78.92
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Cetara,40,3,1,1,35,0.7222,79.43
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Cetara S.C.,41,3,1,2,35,0.6959,77.78
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Dragonea,42,2,1,2,37,0.6154,75.26
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A14d_mm,Salerno G.C.,39,2,1,1,35,0.6389,77.71
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Albori,42,3,1,2,36,0.6974,74.59
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Cetara,40,3,1,4,32,0.6389,73.14
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,76.11
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Dragonea,42,2,1,3,36,0.5897,72.11
+16,Imax_mmh + D_h + NV_dVWC_15 + NV_VWC0_15 + A30d_mm,Salerno G.C.,39,2,1,4,32,0.5556,73.71
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Albori,42,3,1,1,37,0.7237,82.16
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Cetara,40,3,1,1,35,0.7222,82.25
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Cetara S.C.,41,3,1,3,34,0.6689,76.11
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Dragonea,42,2,1,1,38,0.641,81.58
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A3d_mm,Salerno G.C.,39,2,1,1,35,0.6389,81.71
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Albori,42,4,0,1,37,0.9737,82.7
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Cetara,40,3,1,1,35,0.7222,82.25
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Cetara S.C.,41,3,1,5,32,0.6149,71.89
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Dragonea,42,2,1,1,38,0.641,81.58
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A7d_mm,Salerno G.C.,39,3,0,1,35,0.9722,81.71
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Albori,42,3,1,1,37,0.7237,81.08
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Cetara,40,3,1,1,35,0.7222,81.14
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Cetara S.C.,41,3,1,2,35,0.6959,77.78
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Dragonea,42,2,1,1,38,0.641,78.95
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A14d_mm,Salerno G.C.,39,2,1,1,35,0.6389,79.43
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Albori,42,3,1,2,36,0.6974,77.3
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Cetara,40,3,1,3,33,0.6667,74.86
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Cetara S.C.,41,3,1,2,35,0.6959,78.33
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Dragonea,42,2,1,3,36,0.5897,75.79
+16,Imax_mmh + D_h + NV_dVWC_30 + NV_VWC0_30 + A30d_mm,Salerno G.C.,39,2,1,4,32,0.5556,75.43
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Albori,42,3,1,2,36,0.6974,77.84
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Cetara,40,3,1,3,33,0.6667,77.14
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Cetara S.C.,41,3,1,4,33,0.6419,73.89
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Dragonea,42,2,1,3,36,0.5897,75.79
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A3d_mm,Salerno G.C.,39,2,1,3,33,0.5833,77.14
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Albori,42,3,1,2,36,0.6974,77.3
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Cetara,40,3,1,2,34,0.6944,77.14
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Cetara S.C.,41,3,1,7,30,0.5608,70
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Dragonea,42,2,1,2,37,0.6154,75.79
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A7d_mm,Salerno G.C.,39,2,1,2,34,0.6111,77.14
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Albori,42,3,1,2,36,0.6974,76.76
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Cetara,40,3,1,1,35,0.7222,76
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Cetara S.C.,41,3,1,3,34,0.6689,75.56
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Dragonea,42,2,1,4,35,0.5641,73.16
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A14d_mm,Salerno G.C.,39,2,1,2,34,0.6111,74.44
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Albori,42,3,1,5,33,0.6184,71.58
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Cetara,40,3,1,7,29,0.5556,70.14
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Cetara S.C.,41,3,1,5,32,0.6149,72.43
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Dragonea,42,2,1,5,34,0.5385,70
+16,Imax_mmh + D_h + NV_dVWC_60 + NV_VWC0_60 + A30d_mm,Salerno G.C.,39,2,1,6,30,0.5,70.86
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Albori,42,3,1,2,36,0.6974,80
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Cetara,40,3,1,2,34,0.6944,78.86
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Cetara S.C.,41,3,1,3,34,0.6689,77.78
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Dragonea,42,2,1,3,36,0.5897,77.89
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A3d_mm,Salerno G.C.,39,2,1,2,34,0.6111,78.86
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Albori,42,3,1,1,37,0.7237,79.46
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Cetara,40,3,1,1,35,0.7222,78.86
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Cetara S.C.,41,3,1,3,34,0.6689,73.51
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Dragonea,42,2,1,1,38,0.641,77.89
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A7d_mm,Salerno G.C.,39,2,1,1,35,0.6389,78.86
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Albori,42,3,1,1,37,0.7237,78.92
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Cetara,40,3,1,2,34,0.6944,77.71
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Cetara S.C.,41,3,1,1,36,0.723,79.44
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Dragonea,42,2,1,3,36,0.5897,75.26
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A14d_mm,Salerno G.C.,39,2,1,1,35,0.6389,76.11
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Albori,42,3,1,4,34,0.6447,73.68
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Cetara,40,3,1,5,31,0.6111,71.67
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Cetara S.C.,41,3,1,3,34,0.6689,75.14
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Dragonea,42,2,1,4,35,0.5641,72.11
+16,Imax_mmh + D_h + V_dVWC_35 + V_VWC0_35 + A30d_mm,Salerno G.C.,39,2,1,3,33,0.5833,72.57
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Albori,42,3,1,3,35,0.6711,74.05
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Cetara,40,3,1,7,29,0.5556,73.14
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Cetara S.C.,41,3,1,3,34,0.6689,77.22
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Dragonea,42,2,1,6,33,0.5128,72.11
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A3d_mm,Salerno G.C.,39,2,1,4,32,0.5556,73.71
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Albori,42,3,1,3,35,0.6711,73.51
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Cetara,40,3,1,5,31,0.6111,73.14
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Cetara S.C.,41,3,1,4,33,0.6419,73.89
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Dragonea,42,2,1,3,36,0.5897,72.11
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A7d_mm,Salerno G.C.,39,2,1,5,31,0.5278,73.71
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Albori,42,3,1,3,35,0.6711,72.97
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Cetara,40,3,1,5,31,0.6111,72
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Cetara S.C.,41,3,1,4,33,0.6419,74.44
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Dragonea,42,2,1,7,32,0.4872,69.74
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A14d_mm,Salerno G.C.,39,2,1,4,32,0.5556,71.11
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Albori,42,3,1,7,31,0.5658,67.89
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Cetara,40,3,1,9,27,0.5,66.29
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Cetara S.C.,41,3,1,6,31,0.5878,69.19
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Dragonea,42,2,1,10,29,0.4103,66.84
+16,Imax_mmh + D_h + V_dVWC_60 + V_VWC0_60 + A30d_mm,Salerno G.C.,39,2,1,5,31,0.5278,67.43
