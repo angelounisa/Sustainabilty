@@ -477,8 +477,8 @@ def fig12_scheme():
             ha="center", fontsize=7)
     # evaluation chain
     yb = 3
-    steps = ["each combination C", "indicator $I_C$\n(Eqs. 7–9)", "threshold τ*\n(Eqs. 10–11)",
-             "leave-one-event-out\n(Eq. 12)", "pooled TSS, 5 gauges\n(Eq. 13; Table 10, Fig. 13)"]
+    steps = ["each combination C", "indicator $I_C$\n(Eqs. 10–12)", "threshold τ*\n(Eq. 13)",
+             "leave-one-event-out\n(Eq. 14)", "pooled TSS, 5 gauges\n(Eq. 15; Table 10, Fig. 13)"]
     bw = 17.2
     for k, t in enumerate(steps):
         box(1 + k * (bw + 3), yb, bw, 7.5, t, "#fff8e1", fs=7)
