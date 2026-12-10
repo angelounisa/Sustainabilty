@@ -1,0 +1,119 @@
+gauge,landslide,D_M,set,threshold
+Albori,L1,3.245,E + Imax,2.448
+Albori,L2,2.716,E + Imax,2.448
+Albori,L3,5.327,E + Imax,2.448
+Albori,L4,1.451,E + Imax,2.448
+Cetara,L1,4.763,E + Imax,2.448
+Cetara,L2,2.4,E + Imax,2.448
+Cetara,L3,5.181,E + Imax,2.448
+Cetara,L4,1.375,E + Imax,2.448
+Cetara S.C.,L1,5.454,E + Imax,2.448
+Cetara S.C.,L2,10.41,E + Imax,2.448
+Cetara S.C.,L3,7.688,E + Imax,2.448
+Cetara S.C.,L4,3.85,E + Imax,2.448
+Dragonea,L1,0.1296,E + Imax,2.448
+Dragonea,L2,2.938,E + Imax,2.448
+Dragonea,"L3,L4",6.796,E + Imax,2.448
+Salerno G.C.,L1,3.072,E + Imax,2.448
+Salerno G.C.,L2,2.41,E + Imax,2.448
+Salerno G.C.,"L3,L4",7.355,E + Imax,2.448
+Albori,L1,3.317,E + Imax + V VWC0 15,2.795
+Albori,L2,2.931,E + Imax + V VWC0 15,2.795
+Cetara,L1,4.813,E + Imax + V VWC0 15,2.795
+Cetara,L2,2.505,E + Imax + V VWC0 15,2.795
+Cetara S.C.,L1,6.039,E + Imax + V VWC0 15,2.795
+Cetara S.C.,L2,12.01,E + Imax + V VWC0 15,2.795
+Dragonea,L1,0.7755,E + Imax + V VWC0 15,2.795
+Dragonea,L2,2.85,E + Imax + V VWC0 15,2.795
+Salerno G.C.,L1,2.93,E + Imax + V VWC0 15,2.795
+Salerno G.C.,L2,2.319,E + Imax + V VWC0 15,2.795
+Albori,L1,4.013,E + Imax + V VWC0 35,2.795
+Albori,L2,2.738,E + Imax + V VWC0 35,2.795
+Albori,L3,5.327,E + Imax + V VWC0 35,2.795
+Albori,L4,1.794,E + Imax + V VWC0 35,2.795
+Cetara,L1,4.779,E + Imax + V VWC0 35,2.795
+Cetara,L2,2.406,E + Imax + V VWC0 35,2.795
+Cetara,L3,5.187,E + Imax + V VWC0 35,2.795
+Cetara,L4,1.678,E + Imax + V VWC0 35,2.795
+Cetara S.C.,L1,5.493,E + Imax + V VWC0 35,2.795
+Cetara S.C.,L2,10.95,E + Imax + V VWC0 35,2.795
+Cetara S.C.,L3,7.704,E + Imax + V VWC0 35,2.795
+Cetara S.C.,L4,3.85,E + Imax + V VWC0 35,2.795
+Dragonea,L1,0.4646,E + Imax + V VWC0 35,2.795
+Dragonea,L2,2.944,E + Imax + V VWC0 35,2.795
+Dragonea,"L3,L4",7.071,E + Imax + V VWC0 35,2.795
+Salerno G.C.,L1,3.403,E + Imax + V VWC0 35,2.795
+Salerno G.C.,L2,2.416,E + Imax + V VWC0 35,2.795
+Salerno G.C.,"L3,L4",7.698,E + Imax + V VWC0 35,2.795
+Albori,L1,3.255,E + Imax + V VWC0 60,2.795
+Albori,L2,2.72,E + Imax + V VWC0 60,2.795
+Albori,L3,5.341,E + Imax + V VWC0 60,2.795
+Albori,L4,1.861,E + Imax + V VWC0 60,2.795
+Cetara,L1,5.056,E + Imax + V VWC0 60,2.795
+Cetara,L2,2.421,E + Imax + V VWC0 60,2.795
+Cetara,L3,5.219,E + Imax + V VWC0 60,2.795
+Cetara,L4,1.751,E + Imax + V VWC0 60,2.795
+Cetara S.C.,L1,5.653,E + Imax + V VWC0 60,2.795
+Cetara S.C.,L2,10.79,E + Imax + V VWC0 60,2.795
+Cetara S.C.,L3,7.74,E + Imax + V VWC0 60,2.795
+Cetara S.C.,L4,3.863,E + Imax + V VWC0 60,2.795
+Dragonea,L1,1.916,E + Imax + V VWC0 60,2.795
+Dragonea,L2,2.938,E + Imax + V VWC0 60,2.795
+Dragonea,"L3,L4",6.919,E + Imax + V VWC0 60,2.795
+Salerno G.C.,L1,3.205,E + Imax + V VWC0 60,2.795
+Salerno G.C.,L2,2.41,E + Imax + V VWC0 60,2.795
+Salerno G.C.,"L3,L4",7.519,E + Imax + V VWC0 60,2.795
+Albori,L1,4.15,E + Imax + NV VWC0 15,2.795
+Albori,L2,2.717,E + Imax + NV VWC0 15,2.795
+Albori,L3,5.332,E + Imax + NV VWC0 15,2.795
+Albori,L4,2.342,E + Imax + NV VWC0 15,2.795
+Cetara,L1,4.817,E + Imax + NV VWC0 15,2.795
+Cetara,L2,2.448,E + Imax + NV VWC0 15,2.795
+Cetara,L3,5.181,E + Imax + NV VWC0 15,2.795
+Cetara,L4,2.141,E + Imax + NV VWC0 15,2.795
+Cetara S.C.,L1,5.484,E + Imax + NV VWC0 15,2.795
+Cetara S.C.,L2,11.25,E + Imax + NV VWC0 15,2.795
+Cetara S.C.,L3,7.701,E + Imax + NV VWC0 15,2.795
+Cetara S.C.,L4,3.897,E + Imax + NV VWC0 15,2.795
+Dragonea,L1,1.03,E + Imax + NV VWC0 15,2.795
+Dragonea,L2,2.944,E + Imax + NV VWC0 15,2.795
+Dragonea,"L3,L4",7.07,E + Imax + NV VWC0 15,2.795
+Salerno G.C.,L1,3.482,E + Imax + NV VWC0 15,2.795
+Salerno G.C.,L2,2.456,E + Imax + NV VWC0 15,2.795
+Salerno G.C.,"L3,L4",7.459,E + Imax + NV VWC0 15,2.795
+Albori,L1,4.355,E + Imax + NV VWC0 30,2.795
+Albori,L2,2.817,E + Imax + NV VWC0 30,2.795
+Albori,L3,5.33,E + Imax + NV VWC0 30,2.795
+Albori,L4,1.728,E + Imax + NV VWC0 30,2.795
+Cetara,L1,4.815,E + Imax + NV VWC0 30,2.795
+Cetara,L2,2.407,E + Imax + NV VWC0 30,2.795
+Cetara,L3,5.181,E + Imax + NV VWC0 30,2.795
+Cetara,L4,1.621,E + Imax + NV VWC0 30,2.795
+Cetara S.C.,L1,5.504,E + Imax + NV VWC0 30,2.795
+Cetara S.C.,L2,11.21,E + Imax + NV VWC0 30,2.795
+Cetara S.C.,L3,7.688,E + Imax + NV VWC0 30,2.795
+Cetara S.C.,L4,3.861,E + Imax + NV VWC0 30,2.795
+Dragonea,L1,0.8078,E + Imax + NV VWC0 30,2.795
+Dragonea,L2,3.003,E + Imax + NV VWC0 30,2.795
+Dragonea,"L3,L4",7.225,E + Imax + NV VWC0 30,2.795
+Salerno G.C.,L1,3.714,E + Imax + NV VWC0 30,2.795
+Salerno G.C.,L2,2.483,E + Imax + NV VWC0 30,2.795
+Salerno G.C.,"L3,L4",7.813,E + Imax + NV VWC0 30,2.795
+Albori,L1,3.952,E + Imax + NV VWC0 60,2.795
+Albori,L2,2.792,E + Imax + NV VWC0 60,2.795
+Albori,L3,5.329,E + Imax + NV VWC0 60,2.795
+Albori,L4,1.755,E + Imax + NV VWC0 60,2.795
+Cetara,L1,4.804,E + Imax + NV VWC0 60,2.795
+Cetara,L2,2.402,E + Imax + NV VWC0 60,2.795
+Cetara,L3,5.202,E + Imax + NV VWC0 60,2.795
+Cetara,L4,1.648,E + Imax + NV VWC0 60,2.795
+Cetara S.C.,L1,5.484,E + Imax + NV VWC0 60,2.795
+Cetara S.C.,L2,10.95,E + Imax + NV VWC0 60,2.795
+Cetara S.C.,L3,7.697,E + Imax + NV VWC0 60,2.795
+Cetara S.C.,L4,3.85,E + Imax + NV VWC0 60,2.795
+Dragonea,L1,0.3784,E + Imax + NV VWC0 60,2.795
+Dragonea,L2,2.983,E + Imax + NV VWC0 60,2.795
+Dragonea,"L3,L4",7.017,E + Imax + NV VWC0 60,2.795
+Salerno G.C.,L1,3.442,E + Imax + NV VWC0 60,2.795
+Salerno G.C.,L2,2.472,E + Imax + NV VWC0 60,2.795
+Salerno G.C.,"L3,L4",7.641,E + Imax + NV VWC0 60,2.795
