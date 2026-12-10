@@ -72,8 +72,9 @@ c1 = [("Separation: AUC = probability that a\nlandslide event has the larger val
 # ---------------- column 2: bivariate / multivariate
 c2 = [("Plane (VWC$_0$, $E$), each sensor:\nkernel density of\nnon-triggering events", "Eq. 8 · Figure 9", 11.5),
       ("Antecedent profiles\n(15, 30/35, 60 cm) vs median\nand IQR of non-triggering events", "Salerno G.C. · Figure 10", 11.5),
-      ("Mahalanobis distance $D_M$ from\nnon-triggering events,\n$x$ = ($E$, $I_{max}$, VWC$_0$ NV 60)", "Eq. 9", 11.5),
-      ("Anomalous if $D_M$ > 2.80 ($\\chi^2_3$, 95 %);\nAUC of $D_M$ and one-sided\nMann–Whitney test", None, 9.5)]
+      ("Mahalanobis distance $D_M$ from\nnon-triggering events: $x$ = ($E$, $I_{max}$,\nVWC$_0$ of each of the 6 sensors)", "Eq. 9", 11.5),
+      ("Reference: rainfall only, $x$ = ($E$, $I_{max}$)\non the same events → contribution\nof soil moisture", None, 9.5),
+      ("Anomalous if $D_M > (\\chi^2_{k;\\,0.95})^{1/2}$\n(2.45 for $k$ = 2; 2.80 for $k$ = 3);\nAUC of $D_M$, one-sided Mann–Whitney", None, 11)]
 # ---------------- column 3: indicator
 c3 = [("Orient each variable with a\nsign fixed a priori: $\\sigma$ = +1 rain,\nVWC; −1 suction", "Eq. 10", 11.5),
       ("Percentile of each variable among\nnon-triggering events (reference $\\mathcal{R}$);\nindicator $I_C$ = mean percentile", "Eqs. 11–12", 11.5),
@@ -108,7 +109,7 @@ ax.add_patch(FancyArrowPatch((xs[2] + cw + 0.6, yl + 1.5), (xs[2] + cw + 0.6, yl
 ax.text(xs[2] + cw + 4.3, yl + 4.5, "×n", fontsize=7, color=COL["i"][1], va="center", ha="left")
 
 # ---------------- outputs
-outs = [("Tables 7–8, Figures 7–8\n(§4.2–4.3)", xs[0]), ("Figures 9–10, §4.4", xs[1]),
+outs = [("Tables 7–8, Figures 7–8\n(§4.2–4.3)", xs[0]), ("Figures 9–10, Table X\n(§4.4)", xs[1]),
         ("Tables 9–10, Figures 11–13\n(§4.5–4.6)", xs[2])]
 yo = 22.8
 for t, x in outs:
